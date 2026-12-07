@@ -212,7 +212,54 @@ def compute_column_name_embeddings(datapath:str, model_name:str='all-MiniLM-L6-v
     return column_name_embeddings
 
 
-def compute_column_value_embeddings(datapath:str, model_name:str='all-MiniLM-L6-v2', hist_bins:int=20) -> tuple[dict[str, dict[str, np.ndarray]], dict[str, dict[str, np.ndarray]]]:
+def _l2_normalize_vec(vec: np.ndarray) -> np.ndarray:
+    """L2-normalize a 1D feature vector, returning zeros if the norm is zero."""
+    norm = float(np.linalg.norm(vec))
+    return vec / norm if norm > 0.0 else vec
+
+
+def compute_numerical_feature_vector(
+    values: pd.Series,
+    hist_bins: int = 20,
+    num_feature_mode: str = 'both',
+    num_hist_weight: float = 0.5,
+    num_mag_weight: float = 0.5,
+) -> np.ndarray:
+    """Build a numerical column representation from histogram and/or magnitude features."""
+    if num_feature_mode not in ('both', 'histogram', 'magnitude', 'weighted'):
+        raise ValueError(f'Unsupported num_feature_mode: {num_feature_mode}')
+    if values.empty:
+        if num_feature_mode == 'histogram':
+            return np.zeros(hist_bins)
+        if num_feature_mode == 'magnitude':
+            return np.zeros(7)
+        return np.zeros(hist_bins + 7)
+
+    if num_feature_mode == 'histogram':
+        st_values = standardize_column(values)
+        return histogram_features(st_values, bins=hist_bins)
+    if num_feature_mode == 'magnitude':
+        return magnitude_features(values.to_numpy())
+
+    st_values = standardize_column(values)
+    feats_hist = histogram_features(st_values, bins=hist_bins)
+    feats_mag = magnitude_features(values.to_numpy())
+    if num_feature_mode == 'weighted':
+        return np.concatenate([
+            num_hist_weight * _l2_normalize_vec(feats_hist),
+            num_mag_weight * _l2_normalize_vec(feats_mag),
+        ])
+    return np.concatenate([feats_hist, feats_mag])
+
+
+def compute_column_value_embeddings(
+    datapath: str,
+    model_name: str = 'all-MiniLM-L6-v2',
+    hist_bins: int = 20,
+    num_feature_mode: str = 'both',
+    num_hist_weight: float = 0.5,
+    num_mag_weight: float = 0.5,
+) -> tuple[dict[str, dict[str, np.ndarray]], dict[str, dict[str, np.ndarray]]]:
 
     column_value_embeddings = dict()
     column_num_value_embeddings = dict()
@@ -259,13 +306,12 @@ def compute_column_value_embeddings(datapath:str, model_name:str='all-MiniLM-L6-
 
         for col in df_numeric.columns:
             values = df_numeric[col].replace([np.inf, -np.inf], np.nan).dropna()
-            if values.empty:
-                # Column had no finite values — emit a zero vector so shapes stay consistent
-                column_num_value_embeddings[filename][col] = np.zeros(hist_bins + 7)
-                continue
-            st_values = standardize_column(values)
-            feats_hist = histogram_features(st_values, bins=hist_bins)
-            feats_mag = magnitude_features(values.to_numpy())
-            column_num_value_embeddings[filename][col] = np.concatenate([feats_hist, feats_mag])
+            column_num_value_embeddings[filename][col] = compute_numerical_feature_vector(
+                values,
+                hist_bins=hist_bins,
+                num_feature_mode=num_feature_mode,
+                num_hist_weight=num_hist_weight,
+                num_mag_weight=num_mag_weight,
+            )
 
     return column_value_embeddings, column_num_value_embeddings

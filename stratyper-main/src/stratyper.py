@@ -21,9 +21,12 @@ class Stratyper:
                  min_cluster_size: int, sampling_type: str, providers: dict[str, str], models: dict[str, str], 
                  temperatures: dict[str, float], context:str, ccta_refinement: bool = False,
                  text_ctd_sampling_type: str | None = None, text_ctd_sample_budget: int = 10,
-                 ctd_sampling_seed: int = 0):
+                 ctd_sampling_seed: int = 0, num_feature_mode: str = 'both',
+                 num_hist_weight: float = 0.5, num_mag_weight: float = 0.5):
         if text_ctd_sampling_type not in (None, 'character_pattern'):
             raise ValueError('text_ctd_sampling_type must be null or character_pattern.')
+        if num_feature_mode not in ('both', 'histogram', 'magnitude', 'weighted'):
+            raise ValueError('num_feature_mode must be both, histogram, magnitude, or weighted.')
         if text_ctd_sampling_type == 'character_pattern':
             if type(text_ctd_sample_budget) is not int or text_ctd_sample_budget <= 0:
                 raise ValueError('text_ctd_sample_budget must be a positive integer.')
@@ -47,6 +50,9 @@ class Stratyper:
         self.text_ctd_sampling_type = text_ctd_sampling_type
         self.text_ctd_sample_budget = text_ctd_sample_budget
         self.ctd_sampling_seed = ctd_sampling_seed
+        self.num_feature_mode = num_feature_mode
+        self.num_hist_weight = float(num_hist_weight)
+        self.num_mag_weight = float(num_mag_weight)
         self.dataframes = dict()
         self._is_num = dict()
         self.annotations = {'stage_1': dict(), 'stage_2': dict()}
@@ -102,7 +108,13 @@ class Stratyper:
             with open(os.path.join(embedding_path, f'column_num_value_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_')), 'rb') as file:
                 column_num_value_embeddings = pickle.load(file)
         else:
-            column_value_embeddings, column_num_value_embeddings = compute_column_value_embeddings(self.dataset_path, model_name=self.models['embedding_model'])
+            column_value_embeddings, column_num_value_embeddings = compute_column_value_embeddings(
+                self.dataset_path,
+                model_name=self.models['embedding_model'],
+                num_feature_mode=self.num_feature_mode,
+                num_hist_weight=self.num_hist_weight,
+                num_mag_weight=self.num_mag_weight,
+            )
             if embedding_path:
                 with open(os.path.join(embedding_path, f'column_value_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_')), 'wb') as file:
                     pickle.dump(column_value_embeddings, file)
@@ -866,7 +878,10 @@ if __name__ == "__main__":
                           number_of_rows_judge=config['number_of_samples_judge'], min_cluster_size=config['min_cluster_size'], 
                           sampling_type=config['sampling_type'], context=config['context'], ccta_refinement=config.get('ccta_refinement', False),
                           text_ctd_sampling_type=config.get('text_ctd_sampling_type'), text_ctd_sample_budget=config.get('text_ctd_sample_budget', 10),
-                          ctd_sampling_seed=config.get('ctd_sampling_seed', 0))
+                          ctd_sampling_seed=config.get('ctd_sampling_seed', 0),
+                          num_feature_mode=config.get('num_feature_mode', 'both'),
+                          num_hist_weight=config.get('num_hist_weight', 0.5),
+                          num_mag_weight=config.get('num_mag_weight', 0.5))
     
     if args.print_progress:
         print('Computing Metadata, Content and Seed Clusters...')
