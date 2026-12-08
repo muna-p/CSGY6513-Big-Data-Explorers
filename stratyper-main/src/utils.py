@@ -474,7 +474,7 @@ def results_summary(samples: dict[str, dict[str, list[tuple[str, str]]]], annota
 
 
 def log_llm_call(logpath:str, prompt:str, response:str, model:str, *, filepath:str=None, column:str=None,
-                 ctd_sampling:dict=None) -> None:
+                 ctd_sampling:dict=None, **measurements) -> None:
     """
     Logs the LLM call to a file.
 
@@ -494,6 +494,7 @@ def log_llm_call(logpath:str, prompt:str, response:str, model:str, *, filepath:s
         log_entry['ctd_sampling'] = ctd_sampling
     if filepath is not None:
         log_entry.update({"filepath": filepath, "column": column})
+    log_entry.update(measurements)
 
     with open(logpath, "a", encoding="utf-8") as f:
         f.write(json.dumps(log_entry, ensure_ascii=False) + "\n")

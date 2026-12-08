@@ -1,0 +1,9 @@
+{
+  "rows": 1059,
+  "methods": [
+    "controlled_character_pattern_b10_s21",
+    "controlled_character_pattern_b10_s42",
+    "controlled_character_pattern_b10_s84"
+  ],
+  "sha256": "4dd205ccb11dbbba7a9f0d487f838f53e4a8d9f955f64cfcda1a110b5f86f878"
+}

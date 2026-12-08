@@ -1,0 +1,4 @@
+-r stratyper-main/requirements-pilot.txt
+-r requirements-offline.txt
+filelock>=3.16,<4
+

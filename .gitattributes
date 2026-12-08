@@ -1,0 +1,3 @@
+# Keep checked-in research records byte-for-byte identical to their SHA-256 values.
+/results/** -text
+/data/manifests/** -text

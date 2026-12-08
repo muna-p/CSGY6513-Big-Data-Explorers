@@ -1,0 +1,110 @@
+datasets:
+- id: NYC-E
+  tables:
+  - data: pilot/nyce_smoke/data/2010-2011_Class_Size_-_Borough_Summary.csv
+    metadata: pilot/nyce_smoke/metadata/2010-2011_Class_Size_-_Borough_Summary.json
+  - data: pilot/nyce_smoke/data/2010-2011_Class_Size_-_Citywide_Summary.csv
+    metadata: pilot/nyce_smoke/metadata/2010-2011_Class_Size_-_Citywide_Summary.json
+methods:
+- id: length
+  runs:
+    NYC-E:
+      directory: runs/nyce_smoke/length_final_20261123-203509
+  settings:
+    comparison: q4_reference
+    comparison_group: two_table_pilot_references
+- id: character_pattern_b10_s42
+  runs:
+    NYC-E:
+      directory: runs/nyce_smoke/character_pattern_b10_s42_final_20261123-203509
+  settings:
+    comparison: q4_reference
+    comparison_group: two_table_pilot_references
+- id: q4_both_t75
+  settings:
+    comparison: q4_numerical
+    comparison_group: abrar_historical
+    historical_weighting: null
+  runs:
+    NYC-E:
+      directory: runs/team_imports/abrar-20261207/q4_numerical/both_t75
+      config: runs/q5/final_integration/q4_shared/recovered_configs/both_t75.yaml
+      pipeline_summary: runs/team_imports/abrar-20261207/q4_numerical/pipeline_summary.json
+      data_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/data
+      metadata_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/metadata
+- id: q4_histogram_t75
+  settings:
+    comparison: q4_numerical
+    comparison_group: abrar_historical
+    historical_weighting: null
+  runs:
+    NYC-E:
+      directory: runs/team_imports/abrar-20261207/q4_numerical/histogram_t75
+      config: runs/q5/final_integration/q4_shared/recovered_configs/histogram_t75.yaml
+      pipeline_summary: runs/team_imports/abrar-20261207/q4_numerical/pipeline_summary.json
+      data_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/data
+      metadata_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/metadata
+- id: q4_magnitude_t75
+  settings:
+    comparison: q4_numerical
+    comparison_group: abrar_historical
+    historical_weighting: null
+  runs:
+    NYC-E:
+      directory: runs/team_imports/abrar-20261207/q4_numerical/magnitude_t75
+      config: runs/q5/final_integration/q4_shared/recovered_configs/magnitude_t75.yaml
+      pipeline_summary: runs/team_imports/abrar-20261207/q4_numerical/pipeline_summary.json
+      data_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/data
+      metadata_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/metadata
+- id: q4_weighted_50_50_t75
+  settings:
+    comparison: q4_numerical
+    comparison_group: abrar_historical
+    historical_weighting: pre_standard_scaler
+  runs:
+    NYC-E:
+      directory: runs/team_imports/abrar-20261207/q4_numerical/weighted_50_50_t75
+      config: runs/q5/final_integration/q4_shared/recovered_configs/weighted_50_50_t75.yaml
+      pipeline_summary: runs/team_imports/abrar-20261207/q4_numerical/pipeline_summary.json
+      data_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/data
+      metadata_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/metadata
+- id: q4_histogram_t90
+  settings:
+    comparison: q4_numerical
+    comparison_group: abrar_historical
+    historical_weighting: null
+  runs:
+    NYC-E:
+      directory: runs/team_imports/abrar-20261207/q4_numerical/histogram_t90
+      config: runs/q5/final_integration/q4_shared/recovered_configs/histogram_t90.yaml
+      pipeline_summary: runs/team_imports/abrar-20261207/q4_numerical/pipeline_summary.json
+      data_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/data
+      metadata_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/metadata
+- id: q4_weighted_50_50_t90
+  settings:
+    comparison: q4_numerical
+    comparison_group: abrar_historical
+    historical_weighting: pre_standard_scaler
+  runs:
+    NYC-E:
+      directory: runs/team_imports/abrar-20261207/q4_numerical/weighted_50_50_t90
+      config: runs/q5/final_integration/q4_shared/recovered_configs/weighted_50_50_t90.yaml
+      pipeline_summary: runs/team_imports/abrar-20261207/q4_numerical/pipeline_summary.json
+      data_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/data
+      metadata_directory: runs/team_imports/t4-numerical-cols-0ae4ac5/pilot/nyce_smoke/metadata
+sampling:
+  seed: 42
+  sample_values: 10
+  context_rows: 3
+  max_context_columns: 9
+  max_value_chars: 160
+judge:
+  endpoint: http://127.0.0.1:11434
+  model: qwen2.5:3b
+  temperature: 0
+  seed: 42
+  num_ctx: 8192
+  num_predict: 512
+  timeout_seconds: 120
+cache_directory: runs/q5/final_integration/q4_shared/cache
+manual_review: q6_review

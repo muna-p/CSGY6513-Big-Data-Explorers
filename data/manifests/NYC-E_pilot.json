@@ -1,0 +1,47 @@
+{
+  "dataset_id": "NYC-E",
+  "scope": "pilot",
+  "tables": [
+    {
+      "table": "2010-2011_Class_Size_-_Borough_Summary.csv",
+      "path": "pilot/nyce_smoke/data/2010-2011_Class_Size_-_Borough_Summary.csv",
+      "archive_member": "education/2010-2011_Class_Size_-_Borough_Summary.csv",
+      "metadata": "pilot/nyce_smoke/metadata/2010-2011_Class_Size_-_Borough_Summary.json",
+      "metadata_member": "education/2010-2011_Class_Size_-_Borough_Summary.json",
+      "sha256": "bedf2eb2d7624e3845e2c5a1e9eeaf02616c3d140e87cee87399d9d0152e871d",
+      "metadata_sha256": "ebb26611987cd18f6d610a5721edeb46b19b9b1f9ce9be99fec9abb251f4a6b1",
+      "rows": 658,
+      "columns": [
+        "BOROUGH",
+        "GRADE",
+        "PROGRAM TYPE",
+        "CORE SUBJECT (MS CORE and 9-12 ONLY)",
+        "CORE COURSE (MS CORE and 9-12 ONLY)",
+        "SERVICE CATEGORY(K-9* ONLY)",
+        "NUMBER OF STUDENTS / SEATS FILLED",
+        "NUMBER OF SECTIONS",
+        "AVERAGE CLASS SIZE"
+      ]
+    },
+    {
+      "table": "2010-2011_Class_Size_-_Citywide_Summary.csv",
+      "path": "pilot/nyce_smoke/data/2010-2011_Class_Size_-_Citywide_Summary.csv",
+      "archive_member": "education/2010-2011_Class_Size_-_Citywide_Summary.csv",
+      "metadata": "pilot/nyce_smoke/metadata/2010-2011_Class_Size_-_Citywide_Summary.json",
+      "metadata_member": "education/2010-2011_Class_Size_-_Citywide_Summary.json",
+      "sha256": "31bf18bebb3083af61f7a78d03a567744d9eb4fe8ec6722c47a6d6d1ab4133e1",
+      "metadata_sha256": "612fae5ca573ace04f4ebd758bd92ff33bb1df83a35635ad6380907d44e2716b",
+      "rows": 154,
+      "columns": [
+        "GRADE",
+        "PROGRAM TYPE",
+        "CORE SUBJECT (MS CORE and 9-12 ONLY)",
+        "CORE COURSE (MS CORE and 9-12 ONLY)",
+        "SERVICE CATEGORY(K-9* ONLY)",
+        "NUMBER OF STUDENTS / SEATS FILLED",
+        "NUMBER OF SECTIONS",
+        "AVERAGE CLASS SIZE"
+      ]
+    }
+  ]
+}

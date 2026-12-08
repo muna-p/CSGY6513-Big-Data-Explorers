@@ -1,0 +1,9 @@
+dataset,method,phase,setting_id,seed,elapsed_seconds,input_tokens,output_tokens,total_tokens,llm_calls,embedding_cache_status,cost_scope,sample_unit,observed_sample_call_count,observed_sample_group_count,observed_sample_values,observed_sample_min,observed_sample_max,observed_known_representatives,observed_sample_counts_json,observed_sampling_profiles_json
+NYC-E,length,prediction_pipeline,,,44.67,,,,,,,,,,,,,,,
+NYC-E,length,ctd,,,,3084,64,,5,,,,,,,,,,,
+NYC-E,length,ccta,,,,0,0,,0,,,,,,,,,,,
+NYC-E,length,historical_judge,,,20.48,,,,10,,,,,,,,,,,
+NYC-E,character_pattern_b10_s42,prediction_pipeline,,,16.06,,,,,,,,,,,,,,,
+NYC-E,character_pattern_b10_s42,ctd,,,,3442,113,,5,,,,,,,,,,,
+NYC-E,character_pattern_b10_s42,ccta,,,,0,0,,0,,,,,,,,,,,
+NYC-E,character_pattern_b10_s42,historical_judge,,,,,,,,,,,,,,,,,,

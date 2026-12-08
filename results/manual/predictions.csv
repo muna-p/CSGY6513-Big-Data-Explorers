@@ -1,0 +1,49 @@
+dataset,table,column,cohort,method,raw_predictions_json,llm_verdicts_json
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,reported_snapshot,length,"[""Grade"", ""Course Level"", ""Age Group"", ""Program Type""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,archived_named,length,"[""Grade"", ""Program Type"", ""Core Subject"", ""Core Course"", ""Service Category"", ""Student/Seat Ratio""]","{""core course"": true, ""core subject"": true, ""grade"": false, ""program type"": false, ""service category"": true, ""student/seat ratio"": false}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,final_shared_pilot,length,"[""Grade"", ""MS Core"", ""Program Type"", ""Number of Students/Seats Filled""]","{""grade"": true, ""ms core"": true, ""number of students/seats filled"": false, ""program type"": false}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),reported_snapshot,length,"[""Course Level"", ""Program Type""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),archived_named,length,"[""Core Course""]","{""core course"": true}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),final_shared_pilot,length,"[""MS Core"", ""CORE SUBJECT""]","{""core subject"": true, ""ms core"": true}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),reported_snapshot,length,"[""Program Type""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),archived_named,length,"[""Service Category"", ""Core Subject""]","{""core subject"": false, ""service category"": true}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),final_shared_pilot,length,"[""MS Core"", ""CORE SUBJECT""]","{""core subject"": false, ""ms core"": false}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,reported_snapshot,length,"[""Program Type""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,archived_named,length,"[""Program Type""]","{""program type"": true}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,final_shared_pilot,length,"[""Program Type""]","{""program type"": true}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),reported_snapshot,length,"[""Course Level""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),archived_named,length,"[""Core Subject""]","{""core subject"": false}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),final_shared_pilot,length,"[""CORE SUBJECT""]","{""core subject"": false}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,BOROUGH,reported_snapshot,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,BOROUGH,archived_named,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,BOROUGH,final_shared_pilot,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,NUMBER OF STUDENTS / SEATS FILLED,reported_snapshot,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,NUMBER OF STUDENTS / SEATS FILLED,archived_named,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,NUMBER OF STUDENTS / SEATS FILLED,final_shared_pilot,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,AVERAGE CLASS SIZE,reported_snapshot,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,AVERAGE CLASS SIZE,archived_named,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,AVERAGE CLASS SIZE,final_shared_pilot,length,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,reported_snapshot,character_pattern,"[""Grade"", ""AgeRange"", ""CourseLevel"", ""ProgramType""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,archived_named,character_pattern,"[""Grade Level"", ""Educational Program"", ""Course Level""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,final_shared_pilot,character_pattern,"[""Grade Level"", ""Program Type Indicator"", ""Core Subject Indicator"", ""MS Core Indicator"", ""9-12 Indicator""]","{""9-12 indicator"": false, ""core subject indicator"": false, ""grade level"": false, ""ms core indicator"": true, ""program type indicator"": false}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),reported_snapshot,character_pattern,"[""CourseLevel""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),archived_named,character_pattern,"[""Course Level"", ""Educational Program""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),final_shared_pilot,character_pattern,"[""Core Subject Indicator"", ""MS Core Indicator"", ""9-12 Indicator"", ""Program Type Indicator"", ""Grade Level""]","{""9-12 indicator"": false, ""core subject indicator"": true, ""grade level"": true, ""ms core indicator"": true, ""program type indicator"": false}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),reported_snapshot,character_pattern,"[""Grade"", ""CourseLevel""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),archived_named,character_pattern,"[""Course Level"", ""Educational Program""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),final_shared_pilot,character_pattern,"[""MS Core Indicator"", ""Grade Level"", ""Program Type Indicator"", ""Core Subject Indicator""]","{""core subject indicator"": false, ""grade level"": false, ""ms core indicator"": false, ""program type indicator"": true}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,reported_snapshot,character_pattern,"[""ProgramType""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,archived_named,character_pattern,"[""Educational Program""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,final_shared_pilot,character_pattern,"[""Program Type Indicator"", ""9-12 Indicator""]","{""9-12 indicator"": false, ""program type indicator"": false}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),reported_snapshot,character_pattern,"[""CourseLevel""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),archived_named,character_pattern,"[""Course Level"", ""Educational Program""]",{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),final_shared_pilot,character_pattern,"[""Core Subject Indicator"", ""MS Core Indicator""]","{""core subject indicator"": false, ""ms core indicator"": true}"
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,BOROUGH,reported_snapshot,character_pattern,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,BOROUGH,archived_named,character_pattern,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,BOROUGH,final_shared_pilot,character_pattern,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,NUMBER OF STUDENTS / SEATS FILLED,reported_snapshot,character_pattern,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,NUMBER OF STUDENTS / SEATS FILLED,archived_named,character_pattern,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,NUMBER OF STUDENTS / SEATS FILLED,final_shared_pilot,character_pattern,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,AVERAGE CLASS SIZE,reported_snapshot,character_pattern,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,AVERAGE CLASS SIZE,archived_named,character_pattern,[],{}
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,AVERAGE CLASS SIZE,final_shared_pilot,character_pattern,[],{}

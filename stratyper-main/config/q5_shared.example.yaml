@@ -1,0 +1,42 @@
+# Copy this file, then fill in the exact datasets and run paths.
+# Paths are relative to the repository root or absolute.
+datasets:
+  - id: NYC-E
+    tables:
+      - data: pilot/nyce_smoke/data/2010-2011_Class_Size_-_Borough_Summary.csv
+        metadata: pilot/nyce_smoke/metadata/2010-2011_Class_Size_-_Borough_Summary.json
+      - data: pilot/nyce_smoke/data/2010-2011_Class_Size_-_Citywide_Summary.csv
+        metadata: pilot/nyce_smoke/metadata/2010-2011_Class_Size_-_Citywide_Summary.json
+
+methods:
+  - id: q2_random_b10_s42
+    settings:
+      comparison: q2_fixed_budget
+      comparison_group: nyce_pilot_controlled
+      budget_unit: cluster
+    runs:
+      NYC-E:
+        directory: runs/experiments/q2/random_b10_s42
+        config: runs/experiments/q2/random_b10_s42/pilot_config.yaml
+  # Add one method entry per sampler, budget, seed, representation or threshold.
+  # Q3 comparison: q3_budget (or q3_allocation for a separate allocation study).
+  # Q4 comparison: q4_numerical. Keep historical weighted and corrected weighted
+  # in distinct comparison groups. Supply settings or the exact pipeline YAML.
+
+sampling:
+  seed: 42
+  sample_values: 10
+  context_rows: 3
+  max_context_columns: 9
+  max_value_chars: 160
+
+judge:
+  endpoint: http://127.0.0.1:11434
+  model: qwen2.5:3b
+  temperature: 0
+  seed: 42
+  num_ctx: 8192
+  num_predict: 512
+  timeout_seconds: 120
+
+cache_directory: runs/q5/formal/cache

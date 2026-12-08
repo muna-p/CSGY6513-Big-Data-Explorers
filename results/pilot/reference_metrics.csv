@@ -1,0 +1,7 @@
+﻿method,scope,total_columns,annotated_columns,predicted_assignments,correct_assignments,incorrect_assignments,unjudged_assignments,hit_columns,unknown_hit_columns,column_coverage,annotation_precision_micro,hit_rate,hit_rate_annotated,predicted_types,singleton_predicted_types,assignments_per_predicted_type
+length,overall,17,10,20,8,12,0,6,0,0.5882352941176471,0.4,0.35294117647058826,0.6,5,0,4.0
+length,textual,11,10,20,8,12,0,6,0,0.9090909090909091,0.4,0.5454545454545454,0.6,5,0,4.0
+length,numerical,6,0,0,0,0,0,0,0,0.0,,0.0,,0,0,
+character_pattern_b10_s42,overall,17,10,36,11,25,0,7,0,0.5882352941176471,0.3055555555555556,0.4117647058823529,0.7,5,0,7.2
+character_pattern_b10_s42,textual,11,10,36,11,25,0,7,0,0.9090909090909091,0.3055555555555556,0.6363636363636364,0.7,5,0,7.2
+character_pattern_b10_s42,numerical,6,0,0,0,0,0,0,0,0.0,,0.0,,0,0,

@@ -1,0 +1,33 @@
+{
+  "rows": 9531,
+  "methods": [
+    "controlled_character_pattern_b10_s21",
+    "controlled_character_pattern_b10_s42",
+    "controlled_character_pattern_b10_s84",
+    "controlled_character_pattern_b20_s21",
+    "controlled_character_pattern_b20_s42",
+    "controlled_character_pattern_b20_s84",
+    "controlled_character_pattern_b5_s21",
+    "controlled_character_pattern_b5_s42",
+    "controlled_character_pattern_b5_s84",
+    "controlled_length_b10_s21",
+    "controlled_length_b10_s42",
+    "controlled_length_b10_s84",
+    "controlled_length_b20_s21",
+    "controlled_length_b20_s42",
+    "controlled_length_b20_s84",
+    "controlled_length_b5_s21",
+    "controlled_length_b5_s42",
+    "controlled_length_b5_s84",
+    "controlled_random_b10_s21",
+    "controlled_random_b10_s42",
+    "controlled_random_b10_s84",
+    "controlled_random_b20_s21",
+    "controlled_random_b20_s42",
+    "controlled_random_b20_s84",
+    "controlled_random_b5_s21",
+    "controlled_random_b5_s42",
+    "controlled_random_b5_s84"
+  ],
+  "sha256": "e7e6e3578358be060264899022b8af36f650b59fdb6365cf5badf4a57880a024"
+}

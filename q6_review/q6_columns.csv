@@ -1,0 +1,9 @@
+dataset,table,column,stratum,gold_complete,source
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,mixed-type textual,true,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),multi-value textual,true,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),structured code textual,true,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,abbreviated categorical textual,true,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),categorical textual,true,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,BOROUGH,singleton textual,true,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,NUMBER OF STUDENTS / SEATS FILLED,numerical count,true,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,AVERAGE CLASS SIZE,numerical continuous,true,t6-sample-review@bffe883/experiments/q6_manual_review.md

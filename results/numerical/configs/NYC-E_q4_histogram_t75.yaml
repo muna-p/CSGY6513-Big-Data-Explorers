@@ -1,0 +1,28 @@
+sampling_type: length
+number_of_samples_ctd: 10
+number_of_samples_ccta: 10
+number_of_rows_ccta: 3
+number_of_samples_judge: 10
+min_cluster_size: 2
+name_clusters:
+- 0.75
+context: most_frequent_5
+ccta_refinement: false
+providers:
+  ctd: ollama
+  ccta: ollama
+  judge: ollama
+models:
+  ctd: qwen2.5:3b
+  ccta: qwen2.5:3b
+  judge: qwen2.5:3b
+  embedding_model: all-MiniLM-L6-v2
+temperatures:
+  ctd: 0.3
+  ccta: 0.0
+  judge: 0.0
+num_feature_mode: histogram
+value_clusters:
+- 0.75
+num_hist_weight: 1.0
+num_mag_weight: 0.0

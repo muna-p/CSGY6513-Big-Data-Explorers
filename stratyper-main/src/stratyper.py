@@ -1,10 +1,15 @@
 import argparse
+from collections.abc import Mapping
 import os
+from pathlib import Path
+from time import perf_counter
 import pandas as pd
 import yaml
 from constants import NAN_VALUES
 from llm_inference import retrieve_seed_types, cluster_type_annotation, closed_cta_single, judge_column_type
-from compute_features import compute_column_name_embeddings, compute_column_value_embeddings
+from compute_features import (NUM_FEATURE_MODES, compute_column_name_embeddings, compute_column_value_embeddings,
+                              compute_numerical_column_embeddings, normalize_numerical_features,
+                              numerical_weight_fractions)
 from utils import get_embeddings_index, normalize_string
 from sentence_transformers import  SentenceTransformer, util
 from sklearn.preprocessing import normalize
@@ -14,17 +19,82 @@ from tqdm import tqdm
 from pandas.api.types import is_numeric_dtype
 import numpy as np
 
+
+def store_checkpoint(path, value):
+    pending = path.with_suffix('.tmp')
+    with pending.open('wb') as file:
+        pickle.dump(value, file)
+    pending.replace(path)
+
+
+class TableFrames(Mapping):
+    """Keep one parsed CSV at a time for collections too large to retain in memory."""
+
+    def __init__(self, path):
+        self.path = path
+        self.names = tuple(name for name in os.listdir(path) if name.endswith('.csv'))
+        self.frame = None
+        self.last = None
+
+    def __iter__(self):
+        return iter(self.names)
+
+    def __len__(self):
+        return len(self.names)
+
+    def __contains__(self, name):
+        return name in self.names
+
+    def __getitem__(self, name):
+        if name not in self:
+            raise KeyError(name)
+        if name != self.last:
+            self.frame = self.last = None
+            self.frame = pd.read_csv(os.path.join(self.path, name), na_values=NAN_VALUES)
+            self.last = name
+        return self.frame
+
+
 class Stratyper:
+
+    @classmethod
+    def from_config(cls, config, *, lazy_frames=False):
+        return cls(
+            dataset_path=config['dataset_path'], respath=config['results_path'], metadata_path=config.get('metadata_path'),
+            other_annotations_paths=config.get('other_annotations_paths'), providers=config['providers'],
+            models=config['models'], temperatures=config['temperatures'],
+            thresholds={'name_clusters': config['name_clusters'], 'value_clusters': config['value_clusters']},
+            number_of_samples_ctd=config['number_of_samples_ctd'], number_of_samples_ccta=config['number_of_samples_ccta'],
+            number_of_rows_ccta=config['number_of_rows_ccta'], number_of_rows_judge=config['number_of_samples_judge'],
+            min_cluster_size=config['min_cluster_size'], sampling_type=config['sampling_type'], context=config['context'],
+            ccta_refinement=config.get('ccta_refinement', False), text_ctd_sampling_type=config.get('text_ctd_sampling_type'),
+            text_ctd_sample_budget=config.get('text_ctd_sample_budget', 10), ctd_sampling_seed=config.get('ctd_sampling_seed', 0),
+            text_ctd_sampling_scope=config.get('text_ctd_sampling_scope', 'column'),
+            num_feature_mode=config.get('num_feature_mode', 'both'), num_hist_weight=config.get('num_hist_weight', 0.5),
+            num_mag_weight=config.get('num_mag_weight', 0.5),
+            ctd_response_attempts=config.get('ctd_response_attempts', 1),
+            lazy_frames=lazy_frames,
+        )
 
     def __init__(self, dataset_path: str, respath: str, metadata_path: str, other_annotations_paths: dict[str, str], thresholds: dict[str, list[float]], 
                  number_of_samples_ctd: int, number_of_samples_ccta: int,number_of_rows_ccta: int, number_of_rows_judge:int,
                  min_cluster_size: int, sampling_type: str, providers: dict[str, str], models: dict[str, str], 
                  temperatures: dict[str, float], context:str, ccta_refinement: bool = False,
                  text_ctd_sampling_type: str | None = None, text_ctd_sample_budget: int = 10,
-                 ctd_sampling_seed: int = 0):
-        if text_ctd_sampling_type not in (None, 'character_pattern'):
-            raise ValueError('text_ctd_sampling_type must be null or character_pattern.')
-        if text_ctd_sampling_type == 'character_pattern':
+                 ctd_sampling_seed: int = 0, text_ctd_sampling_scope: str = 'column',
+                 num_feature_mode: str = 'both', num_hist_weight: float = 0.5, num_mag_weight: float = 0.5,
+                 ctd_response_attempts: int = 1, lazy_frames: bool = False):
+        if num_feature_mode not in NUM_FEATURE_MODES:
+            raise ValueError(f'Unsupported num_feature_mode: {num_feature_mode}')
+        if num_feature_mode == 'weighted':
+            numerical_weight_fractions(num_hist_weight, num_mag_weight)
+        sampling_methods = {'column': (None, 'character_pattern'),
+                            'cluster': ('random', 'length', 'character_pattern', 'character_pattern_tail')}
+        if text_ctd_sampling_scope not in sampling_methods:
+            raise ValueError('text_ctd_sampling_scope must be column or cluster.')
+        if text_ctd_sampling_type not in sampling_methods[text_ctd_sampling_scope]:
+            raise ValueError(f'Unsupported CTD sampler {text_ctd_sampling_type!r} for {text_ctd_sampling_scope} scope.')
+        if text_ctd_sampling_type is not None:
             if type(text_ctd_sample_budget) is not int or text_ctd_sample_budget <= 0:
                 raise ValueError('text_ctd_sample_budget must be a positive integer.')
             if type(ctd_sampling_seed) is not int:
@@ -47,7 +117,16 @@ class Stratyper:
         self.text_ctd_sampling_type = text_ctd_sampling_type
         self.text_ctd_sample_budget = text_ctd_sample_budget
         self.ctd_sampling_seed = ctd_sampling_seed
-        self.dataframes = dict()
+        self.text_ctd_sampling_scope = text_ctd_sampling_scope
+        self.ctd_response_attempts = ctd_response_attempts
+        self.num_feature_mode = num_feature_mode
+        self.num_hist_weight = num_hist_weight
+        self.num_mag_weight = num_mag_weight
+        frames = TableFrames(self.dataset_path)
+        self.dataframes = frames if lazy_frames else dict(frames)
+        self.lazy_frames = lazy_frames
+        self.table_rows = dict()
+        self.column_dtypes = dict()
         self._is_num = dict()
         self.annotations = {'stage_1': dict(), 'stage_2': dict()}
         self.communities_names_columns = dict()
@@ -60,21 +139,18 @@ class Stratyper:
         if not os.path.exists(self.respath):
             os.makedirs(self.respath)
 
-        for fname in os.listdir(self.dataset_path):
-            if fname.endswith('.csv'):
-                df = pd.read_csv(os.path.join(self.dataset_path, fname), na_values=NAN_VALUES)
-                self.dataframes[fname] = df
+        for fname, df in self.dataframes.items():
+            self.table_rows[fname] = len(df)
+            dtypes = df.dtypes.to_dict()
+            self.column_dtypes[fname] = dtypes
+            self._is_num[fname] = {column: is_numeric_dtype(dtype) for column, dtype in dtypes.items()}
+        if lazy_frames:
+            frames.frame = frames.last = None
 
-                if fname not in self._is_num:
-                    self._is_num[fname] = dict()
+    def compute_clusters(self, embedding_path: str, print_progress: bool = True, recompute: bool = False,
+                         *, resume_value_embeddings: bool = False):
 
-                for col in df.columns:
-                    if pd.api.types.is_numeric_dtype(df[col]):
-                        self._is_num[fname][col] = True
-                    else:
-                        self._is_num[fname][col] = False
-
-    def compute_clusters(self, embedding_path: str, print_progress: bool = True, recompute: bool = False):
+        started = perf_counter()
 
         def communities_columns(communities:list[list[int]], index_file_column: dict[int, tuple[str, str]]) -> list[list[tuple[str, str]]]:
             communities_columns = [list() for i in range(len(communities))]
@@ -87,36 +163,70 @@ class Stratyper:
                     communities_columns[index].append(to_append)   
             return communities_columns
 
-        if embedding_path and os.path.exists(os.path.join(embedding_path, f'column_name_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_'))) and not recompute:
-            with open(os.path.join(embedding_path, f'column_name_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_')), 'rb') as file:
+        embedding_model = self.models['embedding_model']
+        model_suffix = embedding_model.replace('/', '_')
+        # Unsuffixed historical caches do not identify the representation that produced them.
+        number_suffix = f'_{self.num_feature_mode}_v2'
+        cache = Path(embedding_path) if embedding_path else None
+        if cache:
+            cache.mkdir(parents=True, exist_ok=True)
+            name_path = cache / f'column_name_embeddings_{model_suffix}.pickle'
+            text_path = cache / f'column_value_embeddings_{model_suffix}.pickle'
+            number_path = cache / f'column_num_value_embeddings_{model_suffix}{number_suffix}.pickle'
+
+        name_cached = bool(cache and name_path.is_file() and not recompute)
+        text_cached = bool(cache and text_path.is_file() and not recompute)
+        number_cached = text_cached and number_path.is_file()
+        self.embedding_cache = dict(zip(('names', 'text', 'numerical'),
+                                        ('reused' if cached else 'built' for cached in (name_cached, text_cached, number_cached))))
+        if print_progress:
+            print('Embedding cache: ' + ', '.join(f'{kind}={state}' for kind, state in self.embedding_cache.items()))
+
+        if name_cached:
+            with name_path.open('rb') as file:
                 column_name_embeddings = pickle.load(file)
         else:
-            column_name_embeddings = compute_column_name_embeddings(self.dataset_path, model_name=self.models['embedding_model'])
-            if embedding_path:
-                with open(os.path.join(embedding_path, f'column_name_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_')), 'wb') as file:
-                    pickle.dump(column_name_embeddings, file)
+            column_name_embeddings = compute_column_name_embeddings(self.dataset_path, model_name=embedding_model)
+            if cache:
+                store_checkpoint(name_path, column_name_embeddings)
 
-        if embedding_path and os.path.exists(os.path.join(embedding_path, f'column_value_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_'))) and not recompute:
-            with open(os.path.join(embedding_path, f'column_value_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_')), 'rb') as file:
+        if text_cached:
+            with text_path.open('rb') as file:
                 column_value_embeddings = pickle.load(file)
-            with open(os.path.join(embedding_path, f'column_num_value_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_')), 'rb') as file:
-                column_num_value_embeddings = pickle.load(file)
+            if number_cached:
+                with number_path.open('rb') as file:
+                    column_num_value_embeddings = pickle.load(file)
+            else:
+                column_num_value_embeddings = compute_numerical_column_embeddings(
+                    self.dataset_path, num_feature_mode=self.num_feature_mode,
+                )
+                store_checkpoint(number_path, column_num_value_embeddings)
         else:
-            column_value_embeddings, column_num_value_embeddings = compute_column_value_embeddings(self.dataset_path, model_name=self.models['embedding_model'])
-            if embedding_path:
-                with open(os.path.join(embedding_path, f'column_value_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_')), 'wb') as file:
-                    pickle.dump(column_value_embeddings, file)
-                with open(os.path.join(embedding_path, f'column_num_value_embeddings_{self.models["embedding_model"]}.pickle'.replace('/', '_')), 'wb') as file:
-                    pickle.dump(column_num_value_embeddings, file)
+            table_checkpoints = (cache / f"value_tables_{model_suffix}{number_suffix}"
+                                 if cache and resume_value_embeddings and not recompute else None)
+            column_value_embeddings, column_num_value_embeddings = compute_column_value_embeddings(
+                self.dataset_path, model_name=embedding_model, num_feature_mode=self.num_feature_mode,
+                embedding_block_size=8192 if self.lazy_frames else None,
+                checkpoint_directory=table_checkpoints,
+            )
+            if cache:
+                store_checkpoint(text_path, column_value_embeddings)
+                store_checkpoint(number_path, column_num_value_embeddings)
+
+        clustering_started = perf_counter()
+        self.embedding_elapsed_seconds = clustering_started - started
 
         name_embeddings, index_file_column = get_embeddings_index(column_name_embeddings)
         name_embeddings_norm = normalize(name_embeddings, norm='l2')
 
-        value_embeddings_num, index_column_value_num = get_embeddings_index(column_num_value_embeddings)
-        value_embeddings, index_column_value = get_embeddings_index(column_value_embeddings)
-
-        value_embeddings_norm = normalize(value_embeddings, norm='l2')
-        value_embeddings_num_norm = normalize(value_embeddings_num, norm='l2')
+        value_embeddings_num, index_column_value_num = get_embeddings_index(column_num_value_embeddings, scale=False)
+        value_embeddings_num_norm = normalize_numerical_features(
+            value_embeddings_num, self.num_feature_mode, self.num_hist_weight, self.num_mag_weight,
+        ) if value_embeddings_num else []
+        value_embeddings_norm, index_column_value = [], {}
+        if any(column_value_embeddings.values()):
+            value_embeddings, index_column_value = get_embeddings_index(column_value_embeddings)
+            value_embeddings_norm = normalize(value_embeddings, norm='l2')
 
         for name_threshold, value_threshold in zip(self.thresholds['name_clusters'], self.thresholds['value_clusters']):
             if print_progress:
@@ -124,10 +234,10 @@ class Stratyper:
             communities_names = util.community_detection(name_embeddings_norm, threshold=name_threshold, min_community_size=self.min_cluster_size)
             communities_names_columns = communities_columns(communities_names, index_file_column)
 
-            communities_values = util.community_detection(value_embeddings_norm, threshold=value_threshold, min_community_size=self.min_cluster_size)
+            communities_values = util.community_detection(value_embeddings_norm, threshold=value_threshold, min_community_size=self.min_cluster_size) if len(value_embeddings_norm) else []
             communities_values_columns = communities_columns(communities_values, index_column_value)
 
-            communities_values_num =  util.community_detection(value_embeddings_num_norm, threshold=value_threshold, min_community_size=self.min_cluster_size)
+            communities_values_num = util.community_detection(value_embeddings_num_norm, threshold=value_threshold, min_community_size=self.min_cluster_size) if len(value_embeddings_num_norm) else []
             communities_values_num_columns = communities_columns(communities_values_num, index_column_value_num)
 
             communities_values_columns.extend(communities_values_num_columns)
@@ -189,6 +299,8 @@ class Stratyper:
 
             self.clusters_combined[(name_threshold, value_threshold)] = clusters_combined
 
+        self.clustering_elapsed_seconds = perf_counter() - clustering_started
+
 
     def column_type_discovery(self, store_files: bool = True, print_progress: bool = True):
 
@@ -230,6 +342,8 @@ class Stratyper:
             logpath_ccta_refinement=logpath_ccta_refinement, api_ccta_refinement=api_ccta_refinement,
             model_ccta_refinement=model_ccta_refinement, text_ctd_sampling_type=self.text_ctd_sampling_type,
             text_ctd_sample_budget=self.text_ctd_sample_budget, ctd_sampling_seed=self.ctd_sampling_seed,
+            text_ctd_sampling_scope=self.text_ctd_sampling_scope, response_attempts=self.ctd_response_attempts,
+            dataframes=self.dataframes if self.lazy_frames else None,
         )
 
         if len(self.clusters_combined) > 1:
@@ -342,9 +456,13 @@ class Stratyper:
                         semantic_types=types_to_use, inverted_index=inverted_index, temperature=self.temperatures['ctd'],
                         context=self.context, text_ctd_sampling_type=self.text_ctd_sampling_type,
                         text_ctd_sample_budget=self.text_ctd_sample_budget, ctd_sampling_seed=self.ctd_sampling_seed,
+                        text_ctd_sampling_scope=self.text_ctd_sampling_scope, response_attempts=self.ctd_response_attempts,
+                        dataframes=self.dataframes if self.lazy_frames else None,
                     )
                     total_input_tokens += input_tokens
                     total_output_tokens += output_tokens
+                    if response is None:
+                        continue
                     answer = response['answer']
                     if not isinstance(answer, list):
                         answer = [answer]
@@ -413,14 +531,13 @@ class Stratyper:
 
         
         if store_files:
-            with open(os.path.join(self.respath, 'annotations_stage_1.pickle'), 'wb') as file:
-                pickle.dump(annotations_stage_1, file)
             with open(os.path.join(self.respath, 'communities_types.pickle'), 'wb') as file:
                 pickle.dump(communities_types, file)
             with open(os.path.join(self.respath, 'inverted_index.pickle'), 'wb') as file:
                 pickle.dump(inverted_index, file)
             with open(os.path.join(self.respath, 'semantic_types.pickle'), 'wb') as file:
                 pickle.dump(semantic_types, file)
+            store_checkpoint(Path(self.respath) / 'annotations_stage_1.pickle', annotations_stage_1)
         
         self.annotations['stage_1'] = annotations_stage_1
         self.semantic_types = semantic_types
@@ -590,8 +707,7 @@ class Stratyper:
         
 
         if store_files:
-            with open(os.path.join(self.respath, 'annotations_stage_2.pickle'), 'wb') as file:
-                pickle.dump(self.annotations['stage_2'], file)
+            store_checkpoint(Path(self.respath) / 'annotations_stage_2.pickle', self.annotations['stage_2'])
 
     def combine_annotations(self, store_files: bool = True):
 
@@ -612,8 +728,7 @@ class Stratyper:
                     all_annotations[fname] = {cname: ans}
 
         if store_files:
-            with open(os.path.join(self.respath, 'all_annotations.pickle'), 'wb') as file:
-                pickle.dump(all_annotations, file)
+            store_checkpoint(Path(self.respath) / 'all_annotations.pickle', all_annotations)
 
 
         self.annotations['all'] = all_annotations
@@ -858,15 +973,7 @@ if __name__ == "__main__":
     with open(args.config, 'r') as f:
         config = yaml.safe_load(f)
 
-    stratyper = Stratyper(dataset_path=config['dataset_path'], respath=config['results_path'], metadata_path=config.get('metadata_path', None),
-                          other_annotations_paths=config.get('other_annotations_paths', None),
-                          providers=config['providers'], models=config['models'], temperatures=config['temperatures'],
-                          thresholds={'name_clusters': config['name_clusters'], 'value_clusters': config['value_clusters']}, number_of_samples_ctd=config['number_of_samples_ctd'],
-                          number_of_samples_ccta=config['number_of_samples_ccta'], number_of_rows_ccta=config['number_of_rows_ccta'], 
-                          number_of_rows_judge=config['number_of_samples_judge'], min_cluster_size=config['min_cluster_size'], 
-                          sampling_type=config['sampling_type'], context=config['context'], ccta_refinement=config.get('ccta_refinement', False),
-                          text_ctd_sampling_type=config.get('text_ctd_sampling_type'), text_ctd_sample_budget=config.get('text_ctd_sample_budget', 10),
-                          ctd_sampling_seed=config.get('ctd_sampling_seed', 0))
+    stratyper = Stratyper.from_config(config)
     
     if args.print_progress:
         print('Computing Metadata, Content and Seed Clusters...')

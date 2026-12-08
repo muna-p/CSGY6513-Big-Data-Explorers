@@ -17,7 +17,6 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent
 UPSTREAM = ROOT / "stratyper-main"
-ORIGINAL_RESULTS = ROOT / "runs" / "nyce_smoke" / "original_length"
 BASE_URL = "http://127.0.0.1:11434"
 STAMP = datetime.now().strftime("%Y%m%d-%H%M%S")
 PYTHON = sys.executable
@@ -57,7 +56,7 @@ def check_local_models(config, stages):
             raise ValueError(f"Pilot requires an installed local Ollama model: {name}")
 
 
-def verify_and_report(results, columns, had_stage_two, config):
+def verify_and_report(results, columns, config):
     sys.path.insert(0, str(UPSTREAM / "src"))
     from utils import extract_dict_from_response
 
@@ -91,10 +90,7 @@ def verify_and_report(results, columns, had_stage_two, config):
     if not config.get("ccta_refinement"):
         report.append("Stage 1 CCTA refinement is disabled by the original pilot configuration.")
     if not (results / "logs_stage_2_ccta.jsonl").exists():
-        if had_stage_two:
-            report.append("Stage 2 CCTA reused cached annotations.")
-        else:
-            report.append("Stage 2 CCTA completed without an eligible candidate request.")
+        report.append("Stage 2 CCTA completed without an eligible candidate request.")
     print("\n".join(report), flush=True)
     (results / f"verified_baseline_{STAMP}.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
     if not predictions:
@@ -105,19 +101,25 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=Path("config/pilot_length.yaml"),
                         help="Absolute path or path relative to stratyper-main.")
+    parser.add_argument("--output-dir", type=Path,
+                        help="Override results_path with a new path relative to the repository root.")
     parser.add_argument("--reuse-environment", action="store_true", help="Accepted for compatibility. The pilot always uses the active environment.")
     parser.add_argument("--skip-judge", action="store_true", help="Run annotation without judge evaluation.")
     args = parser.parse_args()
     config_path = (UPSTREAM / args.config).resolve()
     config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
     results = (UPSTREAM / config["results_path"]).resolve()
-    use_pattern = config.get("text_ctd_sampling_type") == "character_pattern"
+    if args.output_dir:
+        override = (ROOT / args.output_dir).resolve()
+        if config.get("embedding_path") and (UPSTREAM / config["embedding_path"]).resolve() == results:
+            config["embedding_path"] = str(override)
+        config["results_path"] = str(override)
+        results = override
+    sampling_method = config.get("text_ctd_sampling_type") or "baseline"
     if config["sampling_type"] != "length" or set(config["providers"].values()) != {"ollama"}:
         raise RuntimeError("The pilot must use length sampling and local Ollama providers.")
-    if use_pattern and results == ORIGINAL_RESULTS:
-        raise RuntimeError("Use a separate results_path for the character-pattern pilot.")
-    results.mkdir(parents=True, exist_ok=True)
-    cli = [PYTHON, "-u", "src/stratyper.py", "--config", str(config_path), "--print"]
+    if results.exists():
+        parser.error(f"Choose a new results_path or --output-dir: {results}")
     tables = sorted((UPSTREAM / config["dataset_path"]).glob("*.csv"))
     columns = set()
     for table in tables:
@@ -125,9 +127,12 @@ def main():
             columns.update((table.name, name) for name in next(csv.reader(handle)))
     stages = ("ctd", "ccta") if args.skip_judge else ("ctd", "ccta", "judge")
     check_local_models(config, stages)
-    had_stage_two = (results / "annotations_stage_2.pickle").exists()
-    run(cli, "character_pattern" if use_pattern else "baseline", results)
-    verify_and_report(results, columns, had_stage_two, config)
+    results.mkdir(parents=True)
+    run_config = results / "pilot_config.yaml"
+    run_config.write_text(yaml.safe_dump(config, sort_keys=False), encoding="utf-8")
+    cli = [PYTHON, "-u", "src/stratyper.py", "--config", str(run_config), "--print"]
+    run(cli, sampling_method, results)
+    verify_and_report(results, columns, config)
     if args.skip_judge:
         return
 

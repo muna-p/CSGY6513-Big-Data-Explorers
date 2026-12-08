@@ -1,6 +1,9 @@
 import pandas as pd
 import numpy as np
 import os
+import pickle
+from hashlib import sha256
+from pathlib import Path
 from sentence_transformers import SentenceTransformer
 from utils import standardize_column
 from tqdm import tqdm
@@ -10,7 +13,12 @@ import nltk
 import math
 from scipy.stats import kurtosis, skew
 from constants import NAN_VALUES
+from sklearn.preprocessing import StandardScaler, normalize
 import torch
+
+NUM_HIST_BINS = 20
+NUM_MAG_FEATURES = 7
+NUM_FEATURE_MODES = ('both', 'histogram', 'magnitude', 'weighted')
 
 def _get_device() -> str:
     if torch.backends.mps.is_available():
@@ -198,7 +206,7 @@ def compute_column_name_embeddings(datapath:str, model_name:str='all-MiniLM-L6-v
     pairs = []
     for filename in tqdm(os.listdir(datapath), desc="Reading column names"):
         file_path = os.path.join(datapath, filename)
-        df = pd.read_csv(file_path, na_values=NAN_VALUES)
+        df = pd.read_csv(file_path, na_values=NAN_VALUES, nrows=0)
         column_name_embeddings[filename] = dict()
         for col in df.columns:
             pairs.append((filename, col))
@@ -212,7 +220,85 @@ def compute_column_name_embeddings(datapath:str, model_name:str='all-MiniLM-L6-v
     return column_name_embeddings
 
 
-def compute_column_value_embeddings(datapath:str, model_name:str='all-MiniLM-L6-v2', hist_bins:int=20) -> tuple[dict[str, dict[str, np.ndarray]], dict[str, dict[str, np.ndarray]]]:
+def compute_numerical_feature_vector(
+    values: pd.Series, hist_bins: int = NUM_HIST_BINS, num_feature_mode: str = 'both',
+) -> np.ndarray:
+    """Return the raw numeric features before fitting cross-column scaling."""
+    if num_feature_mode not in NUM_FEATURE_MODES:
+        raise ValueError(f'Unsupported num_feature_mode: {num_feature_mode}')
+    values = values.replace([np.inf, -np.inf], np.nan).dropna()
+    blocks = []
+    if num_feature_mode != 'magnitude':
+        blocks.append(histogram_features(standardize_column(values), bins=hist_bins)
+                      if not values.empty else np.zeros(hist_bins))
+    if num_feature_mode != 'histogram':
+        blocks.append(magnitude_features(values.to_numpy(dtype=float))
+                      if not values.empty else np.zeros(NUM_MAG_FEATURES))
+    return np.concatenate(blocks)
+
+
+def numerical_weight_fractions(hist_weight: float, mag_weight: float) -> tuple[float, float]:
+    total = hist_weight + mag_weight
+    if min(hist_weight, mag_weight) < 0 or not math.isfinite(total) or total <= 0:
+        raise ValueError('Numerical feature weights must be nonnegative, finite and sum to a positive number.')
+    return hist_weight / total, mag_weight / total
+
+
+def normalize_numerical_features(
+    vectors, num_feature_mode: str = 'both', num_hist_weight: float = 0.5,
+    num_mag_weight: float = 0.5, hist_bins: int = NUM_HIST_BINS,
+) -> np.ndarray:
+    scaled = StandardScaler().fit_transform(vectors)
+    if num_feature_mode == 'weighted':
+        wh, wm = numerical_weight_fractions(num_hist_weight, num_mag_weight)
+        # Apply weights after scaling, so each weight is the block's cosine contribution.
+        scaled = np.concatenate([
+            math.sqrt(wh) * normalize(scaled[:, :hist_bins]),
+            math.sqrt(wm) * normalize(scaled[:, hist_bins:]),
+        ], axis=1)
+    return normalize(scaled)
+
+
+def _numeric_table_features(df, hist_bins, num_feature_mode):
+    return {
+        col: compute_numerical_feature_vector(values, hist_bins, num_feature_mode)
+        for col, values in df.select_dtypes(include=['number']).items()
+    }
+
+
+def compute_numerical_column_embeddings(
+    datapath: str, hist_bins: int = NUM_HIST_BINS, num_feature_mode: str = 'both',
+) -> dict[str, dict[str, np.ndarray]]:
+    return {
+        filename: _numeric_table_features(pd.read_csv(os.path.join(datapath, filename), na_values=NAN_VALUES),
+                                          hist_bins, num_feature_mode)
+        for filename in sorted(os.listdir(datapath)) if filename.endswith('.csv')
+    }
+
+
+def mean_value_embeddings(model, unique_values, column_indices, block_size):
+    if not block_size or len(unique_values) <= block_size:
+        vectors = model.encode(unique_values, batch_size=256, show_progress_bar=False)
+        return {column: vectors[indices].mean(axis=0)
+                for column, indices in column_indices.items() if len(indices)}
+
+    ordered_indices = {column: np.sort(indices) for column, indices in column_indices.items() if len(indices)}
+    sums = {column: 0.0 for column in ordered_indices}
+    for start in range(0, len(unique_values), block_size):
+        end = min(start + block_size, len(unique_values))
+        vectors = model.encode(unique_values[start:end], batch_size=256, show_progress_bar=False)
+        for column, indices in ordered_indices.items():
+            lower, upper = np.searchsorted(indices, (start, end))
+            sums[column] += vectors[indices[lower:upper] - start].sum(axis=0, dtype=np.float64)
+    return {column: (sums[column] / len(indices)).astype(vectors.dtype)
+            for column, indices in ordered_indices.items()}
+
+
+def compute_column_value_embeddings(
+    datapath: str, model_name: str = 'all-MiniLM-L6-v2', hist_bins: int = NUM_HIST_BINS,
+    num_feature_mode: str = 'both', embedding_block_size: int | None = None,
+    checkpoint_directory: Path | None = None,
+) -> tuple[dict[str, dict[str, np.ndarray]], dict[str, dict[str, np.ndarray]]]:
 
     column_value_embeddings = dict()
     column_num_value_embeddings = dict()
@@ -222,50 +308,58 @@ def compute_column_value_embeddings(datapath:str, model_name:str='all-MiniLM-L6-
     else:
         model = SentenceTransformer(model_name, device=device)
 
-    # Process one file at a time — bounded memory, no global DataFrame cache
-    for filename in tqdm(os.listdir(datapath), desc="Computing embeddings"):
+    filenames = os.listdir(datapath)
+    checkpoints = {}
+    if checkpoint_directory is not None:
+        checkpoint_directory.mkdir(parents=True, exist_ok=True)
+        checkpoints = {
+            name: checkpoint_directory / f"{sha256(name.encode('utf-8')).hexdigest()}.pickle"
+            for name in filenames
+        }
+        print(f"Complete value embedding checkpoints: {sum(p.is_file() for p in checkpoints.values())}/{len(filenames)}")
+
+    # Process one file at a time – bounded memory, no global DataFrame cache
+    for filename in tqdm(filenames, desc="Computing embeddings"):
+        checkpoint = checkpoints.get(filename)
+        if checkpoint is not None and checkpoint.is_file():
+            with checkpoint.open("rb") as handle:
+                text_embeddings, numeric_embeddings = pickle.load(handle)
+            if text_embeddings is not None:
+                column_value_embeddings[filename] = text_embeddings
+            column_num_value_embeddings[filename] = numeric_embeddings
+            continue
+
         file_path = os.path.join(datapath, filename)
         df = pd.read_csv(file_path, na_values=NAN_VALUES)
 
         df_non_numeric = df.select_dtypes(exclude=['number'])
-        df_numeric = df.select_dtypes(include=['number'])
-
-        column_num_value_embeddings[filename] = dict()
+        column_num_value_embeddings[filename] = _numeric_table_features(df, hist_bins, num_feature_mode)
 
         if not df_non_numeric.empty:
-            column_value_embeddings[filename] = dict()
-
-            # Collect unique values per column (capped), encode the whole file in one batch
+            # Compute each column mean over all its distinct non-null values.
             col_vals_map = {}
             file_unique = set()
             for col in df_non_numeric.columns:
-                vals = df_non_numeric[col].dropna().astype(str).unique()#[:max_vals_per_col]
+                vals = df_non_numeric[col].dropna().astype(str).unique()
                 col_vals_map[col] = vals
                 file_unique.update(vals)
 
             unique_list = list(file_unique)
-            embs = model.encode(unique_list, batch_size=256, show_progress_bar=False)
             val_to_idx = {v: i for i, v in enumerate(unique_list)}
+            col_indices = {column: np.array([val_to_idx[value] for value in values], dtype=np.intp)
+                           for column, values in col_vals_map.items()}
+            column_value_embeddings[filename] = mean_value_embeddings(
+                model, unique_list, col_indices, embedding_block_size,
+            )
 
-            for col, vals in col_vals_map.items():
-                idxs = [val_to_idx[v] for v in vals if v in val_to_idx]
-                if idxs:
-                    column_value_embeddings[filename][col] = embs[idxs].mean(axis=0)
-
-            # Release the embedding matrix and drain the MPS allocator cache
-            del embs, unique_list, val_to_idx
+            del unique_list, val_to_idx, col_vals_map, col_indices, file_unique
             if device == "mps":
                 torch.mps.empty_cache()
 
-        for col in df_numeric.columns:
-            values = df_numeric[col].replace([np.inf, -np.inf], np.nan).dropna()
-            if values.empty:
-                # Column had no finite values — emit a zero vector so shapes stay consistent
-                column_num_value_embeddings[filename][col] = np.zeros(hist_bins + 7)
-                continue
-            st_values = standardize_column(values)
-            feats_hist = histogram_features(st_values, bins=hist_bins)
-            feats_mag = magnitude_features(values.to_numpy())
-            column_num_value_embeddings[filename][col] = np.concatenate([feats_hist, feats_mag])
+        if checkpoint is not None:
+            pending = checkpoint.with_suffix(".tmp")
+            with pending.open("wb") as handle:
+                pickle.dump((column_value_embeddings.get(filename), column_num_value_embeddings[filename]), handle)
+            pending.replace(checkpoint)
 
     return column_value_embeddings, column_num_value_embeddings

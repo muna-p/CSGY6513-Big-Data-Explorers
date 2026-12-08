@@ -1,0 +1,36 @@
+name_clusters:
+- 0.99
+- 0.9
+- 0.75
+value_clusters:
+- 0.99
+- 0.9
+- 0.75
+min_cluster_size: 2
+providers:
+  ctd: ollama
+  ccta: ollama
+  judge: ollama
+models:
+  ctd: qwen2.5:3b
+  ccta: qwen2.5:3b
+  judge: qwen2.5:3b
+  embedding_model: all-MiniLM-L6-v2
+temperatures:
+  ctd: 0.3
+  ccta: 0.0
+  judge: 0.0
+sampling_type: length
+num_feature_mode: both
+context: most_frequent_5
+number_of_rows_ccta: 3
+number_of_samples_ctd: 10
+number_of_samples_ccta: 10
+number_of_samples_judge: 10
+ccta_refinement: false
+dataset_path: '@repo/runs/expanded_experiments/datasets/NYC-CG/subset-20/data'
+metadata_path: '@repo/runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata'
+results_path: '@repo/runs/expanded_experiments/NYC-CG/subset-20/baseline_cascade'
+embedding_path: '@repo/runs/expanded_experiments/embedding_cache/543df6eca7ea950d8b5b'
+other_annotations_paths: null
+ctd_response_attempts: 2

@@ -1,0 +1,620 @@
+{
+  "results/main/predictions.csv": {
+    "source": "runs/q5/expanded/subset-20/with-native-cascade/evaluated/column_evaluations.csv",
+    "source_sha256": "6d5640a2f348713fb5797733d55415026f8bcc16045af7d1aa1801c4ce61d541",
+    "export_sha256": "90975c72564978c3f7c0de7f3e35693a99e7d8bfd406b56d87b193ac960a5e70"
+  },
+  "results/main/verdicts.jsonl": {
+    "source": "runs/q5/expanded/subset-20/with-native-cascade/evaluated/judge_records.jsonl",
+    "source_sha256": "b21fdd99c3ae35ffd91c58a1319d8e9d74f59b1153335535c5525df82f463cf9",
+    "export_sha256": "f6a1f4ff52ed6768216c55057b8fe879be050ac06ee31d597dad78dd566ca67a"
+  },
+  "results/main/reference_metrics.csv": {
+    "source": "runs/q5/expanded/subset-20/with-native-cascade/evaluated/metrics.csv",
+    "source_sha256": "3994e04dbfb8e414502f1eab75d33cdde1af2b0a1994f129fe943a4176b02f77",
+    "export_sha256": "3994e04dbfb8e414502f1eab75d33cdde1af2b0a1994f129fe943a4176b02f77"
+  },
+  "results/main/costs.csv": {
+    "source": "runs/q5/expanded/subset-20/with-native-cascade/evaluated/costs.csv",
+    "source_sha256": "9499702b0035dea4185ccb74aea7e353465be2a791a7889eec8a4f705f309a33",
+    "export_sha256": "1044e2183a9c9f4332244f59f9dfb2f01e48f49615507e7f65695c4b6860757c"
+  },
+  "results/main/configs/NYC-E_controlled_random_b5_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b5_s42/run_config.yaml",
+    "source_sha256": "edc6d77b3c9acd9982114eeb25744bbd5627f53006f690d8edf84a30e09e7de6",
+    "export_sha256": "9389644bea87e9a174833b54d3df2f9983986679a15fa8bc81bd2d2eb5e09d5b"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b5_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b5_s42/run_config.yaml",
+    "source_sha256": "5b557fb4041ec61958e6fe9388b22c9b9a5978d349a45509f47539b4fa6804fc",
+    "export_sha256": "00011b4bf8ef3ccc02d05bfdef33700aba0f9a766f3e77d0230e0b7281109dba"
+  },
+  "results/main/configs/NYC-E_controlled_random_b5_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b5_s21/run_config.yaml",
+    "source_sha256": "68b1fc3d475f6c43e221399bb8c105e67359b0be3f9b28c58897802564695964",
+    "export_sha256": "ea890b89568d36314479d00ccfe4e2bc3bacfe7e60809ae1bb0f1bd358b0dfb7"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b5_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b5_s21/run_config.yaml",
+    "source_sha256": "fc8feba756da245cfe1fe4a140e5add1fe52c40d239a91e5992cce7cff989744",
+    "export_sha256": "077995dbf8e9f935bce3e573207d4cb22a3aae4e28413e74cbe7df86873e264c"
+  },
+  "results/main/configs/NYC-E_controlled_random_b5_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b5_s84/run_config.yaml",
+    "source_sha256": "8c4c6fa6bc0f959448d6a0f280de70c6ddf7d581b3f41bd94a40cd3797656e93",
+    "export_sha256": "416c9b2e2ef16446e0486ae04eefd23d1b59e6d6462cff4e1119684bc845e390"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b5_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b5_s84/run_config.yaml",
+    "source_sha256": "48bc8b965d2147e66033e6b9d6df33d95c57d171e5ed6a60c3ec864a600e846e",
+    "export_sha256": "c276b2698167cae4b1470cdbfa4f502f8001ec89ddc63e522de44279c77680a9"
+  },
+  "results/main/configs/NYC-E_controlled_random_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b10_s42/run_config.yaml",
+    "source_sha256": "01d84dcacf2162e44a910a57143150f35545e19a54012b769d4e78addb4989a0",
+    "export_sha256": "1c74a3fa83f5068899b112108bcdf9b8c149c55a753dddfcb31b47423eaa2a62"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b10_s42/run_config.yaml",
+    "source_sha256": "950249d6551019436046866336348c7adc1cdf356e3e860f49161335ee365ba4",
+    "export_sha256": "850b36aa38f2acd8a2dc5a5a40611c94ba55c289210975dbdc9e8c6ec4d8d8a6"
+  },
+  "results/main/configs/NYC-E_controlled_random_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b10_s21/run_config.yaml",
+    "source_sha256": "e93a6b11bb3b7b5cdccc4d4040df0c8aa36fd989536f63949f5a160ab15a0e04",
+    "export_sha256": "34ff1553d39baafadf9dccff05b83d8352e585a5c63756b5891fbc836815db8d"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b10_s21/run_config.yaml",
+    "source_sha256": "0acf1c31f002bc9b047affe70f0468eeee3e83c2c36dae74791766c63b34304f",
+    "export_sha256": "cbff84576217d7fe6351300fcb518edbe8e9df14b230100647f5ea7598b3f82a"
+  },
+  "results/main/configs/NYC-E_controlled_random_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b10_s84/run_config.yaml",
+    "source_sha256": "fa052c59d7194ae7367ae92308c5f427d25dd86f38520a00f052bbb94410ad06",
+    "export_sha256": "6e0a0a7be40944767dfb40188472bf0046881ed4f9914d6694e5ded3bcc867eb"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b10_s84/run_config.yaml",
+    "source_sha256": "9782f593bd6c58304f07c784949ccc610d35564045a86029adaab34aa33dd0e1",
+    "export_sha256": "9ce9255f39650412cf86d4d5c6bd888c9865fb6c23101d3aaa2c677ef07f6e64"
+  },
+  "results/main/configs/NYC-E_controlled_random_b20_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b20_s42/run_config.yaml",
+    "source_sha256": "42a8283875782cf4f1656a0aaa7eb1193c8475220899bb46bcfd2439c82c683a",
+    "export_sha256": "f5bc5deb406f9d82a883dc2695cc4c8fc16bcbf9565d5053500bdb193bd85053"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b20_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b20_s42/run_config.yaml",
+    "source_sha256": "829cf17cd00e61a36bfe0379e71404c8a96d2d2fca97771acee6b90d5baee769",
+    "export_sha256": "9fddf7d1daaf131739bd23f95b9e9dc23f5acaae10098b7b15535609d32197b4"
+  },
+  "results/main/configs/NYC-E_controlled_random_b20_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b20_s21/run_config.yaml",
+    "source_sha256": "9007bd12dea373327b0d88bb4d93e7ec73f12f5d786287fbc6689f8fe825f706",
+    "export_sha256": "ff79a7656a2645a8fbdeb9e090d29cc5722853f17aead9bfde8a0a3dc1fb1cde"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b20_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b20_s21/run_config.yaml",
+    "source_sha256": "d0f60e0b062b883ee88caddf402aa374a5b4dedfa0aecaeb7da5602af29c5ee8",
+    "export_sha256": "2f905d5b3791ddb46f2926932b2168160d99456020f9620c262eef976802ac9f"
+  },
+  "results/main/configs/NYC-E_controlled_random_b20_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/random_b20_s84/run_config.yaml",
+    "source_sha256": "f5134fbc18112fed56786a8d00fb477fcef5427ec87dc38fdf6aaa86e6960ca2",
+    "export_sha256": "0657970f5cce707ecc7ac7bb29d9396d5bb782ea12b23fefdd1806fbcd598c02"
+  },
+  "results/main/configs/NYC-CG_controlled_random_b20_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/random_b20_s84/run_config.yaml",
+    "source_sha256": "22b1b5d86b30c885b23c8b86675722d2fc6d98452d86d4205825c8589b67285f",
+    "export_sha256": "58579031cdf07606a6145252e940be4296fc8240d3621ff064c8d086d4fcf859"
+  },
+  "results/main/configs/NYC-E_controlled_length_b5_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b5_s42/run_config.yaml",
+    "source_sha256": "5c20cc3b4358a9af74e85f12998853ed4ca25fc311e102cf7d9ee2d05c39d7bb",
+    "export_sha256": "4340dd4ba641ee5dd03a73aeeaa00470f08ba7a60f8006429a311a189d13f819"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b5_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b5_s42/run_config.yaml",
+    "source_sha256": "cd10a6e311b5de6af880ddbed29b62a05d5b4e0bdc6b6019238645c0a451d6a1",
+    "export_sha256": "a8a8dcc08c7f49ea913cfa44db7c7f79fedd06211ccf00ed55a737c4d3311a4e"
+  },
+  "results/main/configs/NYC-E_controlled_length_b5_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b5_s21/run_config.yaml",
+    "source_sha256": "a7c879c9ad203717e026806a8feb13b70a5f67bd15c86b96d3e6e15cc5bd27fa",
+    "export_sha256": "f1530cf1820f4cd0f18b351dde3610b8d1b6cf1dcf2c3051c9db3b0e95f760d1"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b5_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b5_s21/run_config.yaml",
+    "source_sha256": "c9a673c764a5ff15c303c0b06cbe51fd7a14cdb95ff7cbc2e0cea34a1c144910",
+    "export_sha256": "70372f26e6b3ae14fa857b5ae7e6c5a1a05dca4b26527f39758cf6928094d7be"
+  },
+  "results/main/configs/NYC-E_controlled_length_b5_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b5_s84/run_config.yaml",
+    "source_sha256": "dd39be9918dc041caa902711b1a5dcfec3f334588bd5dae605233d90c21d6fa1",
+    "export_sha256": "2f607b13e50e8690f3e4fe04dbf3dadf99ddbe9f8439f18fc42f1c7a7095b8d9"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b5_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b5_s84/run_config.yaml",
+    "source_sha256": "1128f2d86da5d239478c7fbb2730e347f4eabd79b8445d73684ccc80e103f3ea",
+    "export_sha256": "f46083986d4d09b76540fd9a146c826e446e812b25511749b8709d7a9451d14c"
+  },
+  "results/main/configs/NYC-E_controlled_length_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b10_s42/run_config.yaml",
+    "source_sha256": "0bdd98fc11e7462ee09fa1a00d4fd0358c6753d7d3e9106bf5e2808e3ef873ad",
+    "export_sha256": "8b0b4d2c6a05ccf9a50a6cec94f5800fb1d794767a2811c394188a07677231a3"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b10_s42/run_config.yaml",
+    "source_sha256": "fdd1e5c6be56871c9f018f9949d5fcd9573451bcf6ec8418d5be8e2b69a72573",
+    "export_sha256": "b9a378ce3be44d919140796b25d7951426ed7f18b66f540ea02564ef76f941e6"
+  },
+  "results/main/configs/NYC-E_controlled_length_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b10_s21/run_config.yaml",
+    "source_sha256": "21db627952f06efacc60ac2d309ce6d6b230bbbb63debba0020ade4fdf862dea",
+    "export_sha256": "13b93740c225a612e7239d385fb795b096bc8b78461ea1cb6d529e6a5562c543"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b10_s21/run_config.yaml",
+    "source_sha256": "ecd14d26601f7252cef19bf8e92b0b975a661a138d254a34c20a87d5e05e7257",
+    "export_sha256": "7d7b0881519e044c6d17f909182e179159d021049d4901ffb2d46518708a1177"
+  },
+  "results/main/configs/NYC-E_controlled_length_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b10_s84/run_config.yaml",
+    "source_sha256": "b9e1baf3364f8e1d98891d1ae11558236caa2d0a8c1ad85479437ec36fea14ba",
+    "export_sha256": "6feae602a78143741d23dc1bc11911b7f1784ce91334829ec927feb3fc62a2b2"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b10_s84/run_config.yaml",
+    "source_sha256": "52977b4537ee00117570fb3c56b4e4834fc2d8dedaf61537d0690a8fb2575274",
+    "export_sha256": "71be6156cfc3008d0916f966381369fd2e59c5f6c0db9e6fb33eae4b43513c59"
+  },
+  "results/main/configs/NYC-E_controlled_length_b20_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b20_s42/run_config.yaml",
+    "source_sha256": "0ca442387567b687d0470b97571d1bd8f5e4f4d737cf39190a06248632746990",
+    "export_sha256": "1093c5fe309078035c7d168310e720646f626dd314379f187fb388cae6a39a29"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b20_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b20_s42/run_config.yaml",
+    "source_sha256": "fa9e3c42a9626cb127f3699120461a8a4c798424ca1855ec9e0b38438776e0c9",
+    "export_sha256": "5e4839ecf38b2f1b225dd6e0d2f0bcace7da36cd325cb667f38467ad119abb49"
+  },
+  "results/main/configs/NYC-E_controlled_length_b20_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b20_s21/run_config.yaml",
+    "source_sha256": "e11d71bc12e8580bfd1ef663c7e00c106501d7971a5e7f3d517239d86c1b47e1",
+    "export_sha256": "abe7ffc61634dddfa1a7edf647d1e2644e699ca48f240a73b22abbc8c037030e"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b20_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b20_s21/run_config.yaml",
+    "source_sha256": "2bb13ae9358fb370d73d07037ff0bddf69035b22c093a4ed74c78eae767741c6",
+    "export_sha256": "34836db973a5915d7fdad2157c6aa0ce2e150788e65f4d85d92a6a119c41cf06"
+  },
+  "results/main/configs/NYC-E_controlled_length_b20_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/length_b20_s84/run_config.yaml",
+    "source_sha256": "9347d6572e256b0dfe26dfe908910226b3a0e71e190c250f0c8a9186733b71e0",
+    "export_sha256": "ce8a8dd18d3fc22e33067b0951a78dabb8a24008c808fc5697bad6b61590ce6e"
+  },
+  "results/main/configs/NYC-CG_controlled_length_b20_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/length_b20_s84/run_config.yaml",
+    "source_sha256": "4c9274c543f6b65ee9e6fc61fd63d1577caf754ef73f12c75ddb8e1c6cbcec42",
+    "export_sha256": "70b7f26b055b4ef3030084acfb205ce82bce65dbf464993304d3c067cf59a47a"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b5_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s42/run_config.yaml",
+    "source_sha256": "5a03817f0737e479c7b9f1ccb542a4f76fca0ddf5af91609d6f8fb36a8234e36",
+    "export_sha256": "d2f3b44301ccd3336596ae0d44a35370aa93ba0ebb71fa101f3684eb9720630b"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b5_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s42/run_config.yaml",
+    "source_sha256": "c4a43f9024d3a5cfec8ae6f8564e03e35c3d4b4aeadeb122aef1c7815b2e09d9",
+    "export_sha256": "e7aa74936ebe3222eff48e5b9fbcdc90e373171c655ffc36bd74b9112f088f8e"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b5_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s21/run_config.yaml",
+    "source_sha256": "0742b641cdd7fa0912a45952415fe9694b300fa2124efe5fbdea0e1db227241d",
+    "export_sha256": "c74b6300b313390dcfb7f3ae491edc6f25ea4fbf19156ae0776ebe6800196ff2"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b5_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s21/run_config.yaml",
+    "source_sha256": "93d9135db5e2f27aa2ce24a49cb90e903a984b6bb3fa2b453bc7e082e6f066ac",
+    "export_sha256": "0ffe4415c3c283dc3d801e1205962b5d041c50062a59fc2968ed3c8df91c3140"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b5_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s84/run_config.yaml",
+    "source_sha256": "887a32c7163bbf890c2c70d1ee685a93b26708645892c3586c12a0b29e5b5b15",
+    "export_sha256": "0d8522b4b99c57f4f64923943a19954175b5b7992fe119c4bb6bec072755ce3f"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b5_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s84/run_config.yaml",
+    "source_sha256": "a60a3e9bc7736a6759da8d8055d66d114c6587cdadc55663910ec13ac539a836",
+    "export_sha256": "d7995d5531dfd331876421881454d8ff4255b972e328aadfe4da48c3d61d6c15"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s42/run_config.yaml",
+    "source_sha256": "82271f41370b75cea7188abf9626479673acf1701959ef829af994efdd403c6c",
+    "export_sha256": "eddafe88679b70338e8942cfdf51b7c019277f66b5aecd88fb71937968a39322"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s42/run_config.yaml",
+    "source_sha256": "f45929c86c848d141e902e4fd33cd0dbb9bc3e0bce05767fdfba5d4d7cdd2958",
+    "export_sha256": "a57dfd2d45e2988af1c04f015cd6225f7062f12b15215ae92551a5c18462f7b9"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s21/run_config.yaml",
+    "source_sha256": "64da53ec69288c85ac1ce9075fc76652ac1e551f2186686cf1111607faedf99a",
+    "export_sha256": "7835ce665eed5c5d0b9275b2805fdc1291bf166429e19a886658ab8bc640a392"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s21/run_config.yaml",
+    "source_sha256": "f208cf2eee5b1bc05223ed4225769b6c33747e2949d9acc688d05b98c3420294",
+    "export_sha256": "eee87311c13677d88cb32d1e75daeb46a7f3aa6f8be1b3ee87cbd31346b832de"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s84/run_config.yaml",
+    "source_sha256": "478280accec0407e5877c34640950bd913ad54af81a1bf1a3c3eeeea42609494",
+    "export_sha256": "0a2e8c95258758378ba23ddc787350cd7456b40a0e157c1baae9a25c105730da"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s84/run_config.yaml",
+    "source_sha256": "0d1284503952d3f7fd86171d9fbd62b7841e8aa5e05e6a7c92ab711a619ded24",
+    "export_sha256": "b334d97db8fac7654cc415c52a0f6a73eefb6e722b5625a4617b3ea426649e1b"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b20_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s42/run_config.yaml",
+    "source_sha256": "aa45fb7c2169a917ce5c0c1794fa85cfc9574d919ba7aedb5db1f3c2527cabcf",
+    "export_sha256": "0ab43f631a0cf6207b9e9fb2b5d34d300bb8bab1cedfb99f5525deba2882b477"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b20_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s42/run_config.yaml",
+    "source_sha256": "9bea5b7026d10b3212cc30abd95b3b0928f3f265bbd87f717a8873cdda004e52",
+    "export_sha256": "481920c3645af4ef79f808f975c60790cc06ef0acbcb1e50a3fe8d5edfd6eb8e"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b20_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s21/run_config.yaml",
+    "source_sha256": "e4793df65847346bb6438799e0b3d9d5653151309d3b73e7f8e9906c5a613138",
+    "export_sha256": "8fff79e1094c061e81fce0b9916389c9d343294c755011bd4b647bfcc8a76696"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b20_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s21/run_config.yaml",
+    "source_sha256": "dd0142c8534c84b0f800635a1feda3d6f01eefb3d34e20ec1a9572085e0ecd3f",
+    "export_sha256": "8d2a635a821febdcf588a3bc57c0a3ea414512776d6e3b87820e42454219fa8c"
+  },
+  "results/main/configs/NYC-E_controlled_character_pattern_b20_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s84/run_config.yaml",
+    "source_sha256": "f7465bee3510bbf787b25b071271e96e679e6ede4be64db0e37c7392b73b0caa",
+    "export_sha256": "4b98736686adbdff1187317ce8649a199596f772339a7526bb8e730b1214cfca"
+  },
+  "results/main/configs/NYC-CG_controlled_character_pattern_b20_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s84/run_config.yaml",
+    "source_sha256": "d08f29a4aa5c23024dd98f734ef0a04245bc14c2205197c062fd64c963f32f27",
+    "export_sha256": "0f15922605a4fc414f04087e4a01145369ca0f1d6fc970e31b0ac048ff5918b2"
+  },
+  "results/main/configs/NYC-E_original_stratyper_baseline.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/baseline_cascade/run_config.yaml",
+    "source_sha256": "75fe1f46e8a259870d0d4678873b087059c21ff58adfb3991eb2519d51e6a1f5",
+    "export_sha256": "6818f64aec132785edcc8fb7dfdd9ef58fa5a6973be1d256e2d36af0453befba"
+  },
+  "results/main/configs/NYC-CG_original_stratyper_baseline.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/baseline_cascade/run_config.yaml",
+    "source_sha256": "a4b574117e08ced4df0ea27451aee6d55ff542a2dca83c3109e1be75a430d2fb",
+    "export_sha256": "4e8e898707fecbe86c21cd03002b38a037d16908bbe83dffa036033f9be525d7"
+  },
+  "results/main/runs.csv": {
+    "source": "runs/q5/expanded/subset-20/with-native-cascade/evaluated/experiment_runs.csv",
+    "source_sha256": "49c8c5baa4c8c7940bb2892b7e53f15480fb76199f1bf635131b33964cbbfc0f",
+    "export_sha256": "bb21aa8006bfe3c220d0c61320309ba52449c6c956bf5e8d0e918f20abb09686"
+  },
+  "results/main/evaluation_metadata.json": {
+    "source": "runs/q5/expanded/subset-20/with-native-cascade/evaluated/run_summary.json",
+    "source_sha256": "dd4ffbe347eb7f4d37ca14083318e6d46ec0dfc5836e5ad3495e73a1d07d7a42",
+    "export_sha256": "a4a6aaafed350a0a259d62977e7f5cf69fa262b443467a824577afb1e3d24ab4"
+  },
+  "results/controlled_reference/verdicts.jsonl": {
+    "source": "runs/q5/expanded/subset-20/budgets-5-10-20/evaluated/judge_records.jsonl",
+    "source_sha256": "281ce6f277ef6229b274ba755a0260f202485430a2511556677dc73ba7932fd6",
+    "export_sha256": "21c278b9f4cc85d3017e2bc7d658171bcc2e5d8f11f8aec2a49730ced1cacf06"
+  },
+  "results/controlled_reference/reference_metrics.csv": {
+    "source": "runs/q5/expanded/subset-20/budgets-5-10-20/evaluated/metrics.csv",
+    "source_sha256": "be7103f2e5dd0b0b65c0243d43a5045edbd376d1d6e9f0c54fb5c4907f2b9d4f",
+    "export_sha256": "be7103f2e5dd0b0b65c0243d43a5045edbd376d1d6e9f0c54fb5c4907f2b9d4f"
+  },
+  "results/controlled_reference/costs.csv": {
+    "source": "runs/q5/expanded/subset-20/budgets-5-10-20/evaluated/costs.csv",
+    "source_sha256": "1977966c2b6c563075c684c0eb80ab40875f8e21e5d55e87cc9adb75f7714f63",
+    "export_sha256": "7df3454542259c0f52ee5ad9de038d8845fdbf8b8a7490c958b2c3477f0391c2"
+  },
+  "results/controlled_reference/runs.csv": {
+    "source": "runs/q5/expanded/subset-20/budgets-5-10-20/evaluated/experiment_runs.csv",
+    "source_sha256": "b5a03e14c7139fc6dc32e0ed081911300ef3112716c20212b1444535c78bbadc",
+    "export_sha256": "0657a3abcd68a350b0d823b1cee0bfa95c8a3f3a543aed6a94c8389ae14b2bd5"
+  },
+  "results/controlled_reference/evaluation_metadata.json": {
+    "source": "runs/q5/expanded/subset-20/budgets-5-10-20/evaluated/run_summary.json",
+    "source_sha256": "b1d0c4c35c471fd4ab14e90f26fd0c97bf5bb3aa678faf7f45227107e1262e63",
+    "export_sha256": "580fca18d4fd468eead6b4cd48ca91ae838ea494fac8d7f19f4b2340711b58d4"
+  },
+  "results/tail/verdicts.jsonl": {
+    "source": "runs/q5/expanded/subset-20/tail-ablation-b10/paired_20261207_150120/judge_records.jsonl",
+    "source_sha256": "315211916bf3464a777275fca292225aa8701869add0a1304eaaf1657c51d780",
+    "export_sha256": "530637545ff7d708ef7204da438808bf17a9411ccfcd370170a61c1c60e916e4"
+  },
+  "results/tail/reference_metrics.csv": {
+    "source": "runs/q5/expanded/subset-20/tail-ablation-b10/paired_20261207_150120/metrics.csv",
+    "source_sha256": "261ebffb30559148597402e5ba11bcfaf1ff6a08b06b5804904c36199220ba52",
+    "export_sha256": "261ebffb30559148597402e5ba11bcfaf1ff6a08b06b5804904c36199220ba52"
+  },
+  "results/tail/costs.csv": {
+    "source": "runs/q5/expanded/subset-20/tail-ablation-b10/paired_20261207_150120/costs.csv",
+    "source_sha256": "d2ac042e28808da64c446cfbde432c18bef147bedafc82236a4e023a3546d5e4",
+    "export_sha256": "62b1482aa2d5843e902b0edee797459569880a4818b0c2c5cf732638d5412c7a"
+  },
+  "results/tail/configs/NYC-E_controlled_character_pattern_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s42/run_config.yaml",
+    "source_sha256": "82271f41370b75cea7188abf9626479673acf1701959ef829af994efdd403c6c",
+    "export_sha256": "eddafe88679b70338e8942cfdf51b7c019277f66b5aecd88fb71937968a39322"
+  },
+  "results/tail/configs/NYC-CG_controlled_character_pattern_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s42/run_config.yaml",
+    "source_sha256": "f45929c86c848d141e902e4fd33cd0dbb9bc3e0bce05767fdfba5d4d7cdd2958",
+    "export_sha256": "a57dfd2d45e2988af1c04f015cd6225f7062f12b15215ae92551a5c18462f7b9"
+  },
+  "results/tail/configs/NYC-E_controlled_character_pattern_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s21/run_config.yaml",
+    "source_sha256": "64da53ec69288c85ac1ce9075fc76652ac1e551f2186686cf1111607faedf99a",
+    "export_sha256": "7835ce665eed5c5d0b9275b2805fdc1291bf166429e19a886658ab8bc640a392"
+  },
+  "results/tail/configs/NYC-CG_controlled_character_pattern_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s21/run_config.yaml",
+    "source_sha256": "f208cf2eee5b1bc05223ed4225769b6c33747e2949d9acc688d05b98c3420294",
+    "export_sha256": "eee87311c13677d88cb32d1e75daeb46a7f3aa6f8be1b3ee87cbd31346b832de"
+  },
+  "results/tail/configs/NYC-E_controlled_character_pattern_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s84/run_config.yaml",
+    "source_sha256": "478280accec0407e5877c34640950bd913ad54af81a1bf1a3c3eeeea42609494",
+    "export_sha256": "0a2e8c95258758378ba23ddc787350cd7456b40a0e157c1baae9a25c105730da"
+  },
+  "results/tail/configs/NYC-CG_controlled_character_pattern_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s84/run_config.yaml",
+    "source_sha256": "0d1284503952d3f7fd86171d9fbd62b7841e8aa5e05e6a7c92ab711a619ded24",
+    "export_sha256": "b334d97db8fac7654cc415c52a0f6a73eefb6e722b5625a4617b3ea426649e1b"
+  },
+  "results/tail/configs/NYC-E_controlled_character_pattern_tail_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_tail_b10_s42/run_config.yaml",
+    "source_sha256": "17bc31af94a2ec521fef1bb0b460e4dc59e8c86947283c0cad2059302a5f89d5",
+    "export_sha256": "0e1f52e59bbe3e103119c12437406fa37e46b06ad8d5346956938ea3083ec0f9"
+  },
+  "results/tail/configs/NYC-CG_controlled_character_pattern_tail_b10_s42.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_tail_b10_s42/run_config.yaml",
+    "source_sha256": "6b732367d97869db0c8a31a5f3e9caafcc9d9b4ad24522c2fe9c1e43eb2ade36",
+    "export_sha256": "f3d6e26dc106766e6861eb2aec296fff7beb18d812aba1b5c5356a865db378b3"
+  },
+  "results/tail/configs/NYC-E_controlled_character_pattern_tail_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_tail_b10_s21/run_config.yaml",
+    "source_sha256": "574741588e56c9e2da7fbe3089c8875a8c29dbc0559487d71524b4db8467a49a",
+    "export_sha256": "2a477079a88fad2d521a9c5ffbd25d0902a648784e180010e699f54c7e85e46a"
+  },
+  "results/tail/configs/NYC-CG_controlled_character_pattern_tail_b10_s21.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_tail_b10_s21/run_config.yaml",
+    "source_sha256": "79a1d19c9ce4fec12e698b7f821ed645393bc5af3a52b3da5d61efdbec786563",
+    "export_sha256": "130c61e27251e268654e19ecd781ab1c74da05c4ad83c20c5243c32e22200e2e"
+  },
+  "results/tail/configs/NYC-E_controlled_character_pattern_tail_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-E/subset-20/character_pattern_tail_b10_s84/run_config.yaml",
+    "source_sha256": "63d669c9734f4cc4ac32ccb3c7cf1c1beb9f8f81fce7a40b6e5ac587ae576c2b",
+    "export_sha256": "66fc4a7988ddf1b38a23b3edc3f0394be1483f9e02c424d8acd0cd6440cd01f3"
+  },
+  "results/tail/configs/NYC-CG_controlled_character_pattern_tail_b10_s84.yaml": {
+    "source": "runs/expanded_experiments/NYC-CG/subset-20/character_pattern_tail_b10_s84/run_config.yaml",
+    "source_sha256": "aa18b1485ab6eaafec0a5af6ca0b0729dc4053277841419c3a9c8ff28d18695d",
+    "export_sha256": "ef902b8ddfe148d6a2f48ef639fbfb376c5d0bd462ccc25f7d3462a3169db3bf"
+  },
+  "results/tail/runs.csv": {
+    "source": "runs/q5/expanded/subset-20/tail-ablation-b10/paired_20261207_150120/experiment_runs.csv",
+    "source_sha256": "49850cdbd089eacfe7261e41a7971091988271d229f11e498aa60314e6850a39",
+    "export_sha256": "c1cb8c078d950703035b32ff952de46ffa9d0fe47eaf18cc1bc84416ef07759f"
+  },
+  "results/tail/evaluation_metadata.json": {
+    "source": "runs/q5/expanded/subset-20/tail-ablation-b10/paired_20261207_150120/run_summary.json",
+    "source_sha256": "4e9329fd67c8e75610b0a1aa5141302c1bc581d6b65d078a68df257109190809",
+    "export_sha256": "dc06474d37b5dcfc805f7886abe80be4256c9dc1b88048c3c1f023f2f9c9359d"
+  },
+  "results/numerical/predictions.csv": {
+    "source": "runs/q5/final_integration/q4_shared/evaluated/column_evaluations.csv",
+    "source_sha256": "1e58dc6fde74217acdca855d394d19c70e6451063b359e05cc80e5d00c033242",
+    "export_sha256": "e2c7648c30080e63336bc7f2dd76852e749bd119e0e57b51dc0231737bec5116"
+  },
+  "results/numerical/verdicts.jsonl": {
+    "source": "runs/q5/final_integration/q4_shared/evaluated/judge_records.jsonl",
+    "source_sha256": "fe988d5bfc8e23d5918d24fe23f62757f6b56d078dd9ac3cb560c06cd56ebc15",
+    "export_sha256": "a0a3b3f8219b7871c7f2959e5308dbc810c2db7b32ed8342702e53734a019248"
+  },
+  "results/numerical/reference_metrics.csv": {
+    "source": "runs/q5/final_integration/q4_shared/evaluated/metrics.csv",
+    "source_sha256": "e8e0a16bd1f84fe1cfb631a7c52fe640731ec8139afcf0fdf6f7f49c174e17b9",
+    "export_sha256": "e8e0a16bd1f84fe1cfb631a7c52fe640731ec8139afcf0fdf6f7f49c174e17b9"
+  },
+  "results/numerical/costs.csv": {
+    "source": "runs/q5/final_integration/q4_shared/evaluated/costs.csv",
+    "source_sha256": "583cba5de913b8f28c04985d60994555608f21ec6ab6be9e8da797b8a75ddcc0",
+    "export_sha256": "0c929743dc8583cb34e692ec2a89153adb29bc2d3fb35eaa5e32ac91997b57e7"
+  },
+  "results/numerical/configs/NYC-E_length.yaml": {
+    "source": "runs/nyce_smoke/length_final_20261123-203509/pilot_config.yaml",
+    "source_sha256": "058f9a4a637eac8ebb1199f81d3cd556d0e1e09b71d98819b230f6dc72a08116",
+    "export_sha256": "058f9a4a637eac8ebb1199f81d3cd556d0e1e09b71d98819b230f6dc72a08116"
+  },
+  "results/numerical/configs/NYC-E_character_pattern_b10_s42.yaml": {
+    "source": "runs/nyce_smoke/character_pattern_b10_s42_final_20261123-203509/pilot_config.yaml",
+    "source_sha256": "6d165139c4e5afd45fa4467f715a2cb4caece26073734dcf68a480ad3573f6ea",
+    "export_sha256": "6d165139c4e5afd45fa4467f715a2cb4caece26073734dcf68a480ad3573f6ea"
+  },
+  "results/numerical/configs/NYC-E_q4_both_t75.yaml": {
+    "source": "runs/q5/final_integration/q4_shared/recovered_configs/both_t75.yaml",
+    "source_sha256": "9b1f59d935631061c97f033967a43de92cc3aafb41b969afe51420816bd857aa",
+    "export_sha256": "7df68fba4a371df1b46ead60ec31d03e379ce2853be53a48dddcc240b895bd3c"
+  },
+  "results/numerical/configs/NYC-E_q4_histogram_t75.yaml": {
+    "source": "runs/q5/final_integration/q4_shared/recovered_configs/histogram_t75.yaml",
+    "source_sha256": "324525446843797304878f4012a6adbb67f03c95fd95f6d4542b525269b07471",
+    "export_sha256": "178718174cc13a3ec1ad2b06d259f931238ee43de9d60be24d6134b8c0a1d13e"
+  },
+  "results/numerical/configs/NYC-E_q4_magnitude_t75.yaml": {
+    "source": "runs/q5/final_integration/q4_shared/recovered_configs/magnitude_t75.yaml",
+    "source_sha256": "10445d91e6261c0c5405cf33456922deb8d66ea6f06ffba5736cf70279e93668",
+    "export_sha256": "e71f78c3292560e2f3902902e3020e92d82fe21a6968ca2dee39870ce6711a36"
+  },
+  "results/numerical/configs/NYC-E_q4_weighted_50_50_t75.yaml": {
+    "source": "runs/q5/final_integration/q4_shared/recovered_configs/weighted_50_50_t75.yaml",
+    "source_sha256": "8d09a3cac8a95786f81ec3175c2dbaa618126dd20f3b785b0e6f7d2ec7324298",
+    "export_sha256": "801ad1617b406c667826f52b1ee35d0fab443deadef165f7b1dfbaa4efa1d5b8"
+  },
+  "results/numerical/configs/NYC-E_q4_histogram_t90.yaml": {
+    "source": "runs/q5/final_integration/q4_shared/recovered_configs/histogram_t90.yaml",
+    "source_sha256": "bcb2fe477e7a735050440f6e7f90612a4802d5b8fde325bfd38a8bf305be602c",
+    "export_sha256": "a627df22868d36a2a156d6da4010c1ffa2b60b0167f397dad666bf0442c04b6a"
+  },
+  "results/numerical/configs/NYC-E_q4_weighted_50_50_t90.yaml": {
+    "source": "runs/q5/final_integration/q4_shared/recovered_configs/weighted_50_50_t90.yaml",
+    "source_sha256": "34c3fc3a0c096993e902a2baba07e5f9793ea9fdc27b499fb82269e0ab22a2b6",
+    "export_sha256": "89b3fa7d526e3cf2287896da60c43cb0cc2730a42a549259d0b2c316a6345b3a"
+  },
+  "results/numerical/runs.csv": {
+    "source": "runs/q5/final_integration/q4_shared/evaluated/experiment_runs.csv",
+    "source_sha256": "1297490e8a37b00d090fd20fe5e23164107f41effb127bfd9dbcf3e316c2c211",
+    "export_sha256": "a5948986e7db1b9144d8e72c0767cc4558f01ea0e179cab9dad0389aba11d34d"
+  },
+  "results/numerical/evaluation_metadata.json": {
+    "source": "runs/q5/final_integration/q4_shared/evaluated/run_summary.json",
+    "source_sha256": "0a55641e26fda8ecae79280d7dc56886b8c57e72c42d6a5730769f00fd1943cf",
+    "export_sha256": "d5f802e6bfe74774fac5901d13af5264017977a1ce5272fd24afd131ffe7b923"
+  },
+  "results/pilot/predictions.csv": {
+    "source": "runs/q5/nyce_smoke/shared_pilot/column_evaluations.csv",
+    "source_sha256": "a666a21539122a7c9c05fb055bc97571444df4b177ed88c13ff07fb8be3a4ea3",
+    "export_sha256": "f69b70a63d0c26a283537042d8167636896919e3f07bc3e5e345d22e8385fc79"
+  },
+  "results/pilot/verdicts.jsonl": {
+    "source": "runs/q5/nyce_smoke/shared_pilot/judge_records.jsonl",
+    "source_sha256": "75e8a2f0efd608097e83ebe731cd0a391e95f11f3893e1555c147f7f758468a5",
+    "export_sha256": "fc91fda49e3fbac7998b14996726068ae7d99f9a31b6c8ab6c104356958888de"
+  },
+  "results/pilot/reference_metrics.csv": {
+    "source": "runs/q5/nyce_smoke/shared_pilot/metrics.csv",
+    "source_sha256": "a6382d1c6d5dd6e8b245b196918caefaec6d73ca0f062b6c41f75027b4d885fa",
+    "export_sha256": "a6382d1c6d5dd6e8b245b196918caefaec6d73ca0f062b6c41f75027b4d885fa"
+  },
+  "results/pilot/costs.csv": {
+    "source": "runs/q5/nyce_smoke/shared_pilot/costs.csv",
+    "source_sha256": "fd27d0d2ab560b3eb03618f9a1b642f99687d6cf68efbeddb71ec48444b3734e",
+    "export_sha256": "330803991a17e4f34942c33f1b397b493c313f3ef4d286358e3971129b6814e1"
+  },
+  "results/pilot/evaluation_metadata.json": {
+    "source": "runs/q5/nyce_smoke/shared_pilot/run_summary.json",
+    "source_sha256": "97a1037fa9bc266acde63a2dd35dc71451d65fed97c6127a48673e890cf0e267",
+    "export_sha256": "ffa5d34a448efe79786f9a5c69a91cc12a9ecbfab483454f08b2f30d6d46c25d"
+  },
+  "results/main/sampling_prompts.csv": {
+    "source": "runs/q5/expanded/subset-20/budgets-5-10-20/sampling/sampling_prompts.csv",
+    "source_sha256": "e162a2a929b57d9f6382fc89aab8ce9fa0e2abcd76ef72f44e14b01bd4b3cd17",
+    "export_sha256": "43f553eac918fda36ad355a14957deb225b4fdc10b983daf52c540d94e73b37f"
+  },
+  "results/tail/prompt_pairs.csv": {
+    "source": "runs/q5/final_integration/tail/tail_sampling_prompt_pairs.csv",
+    "source_sha256": "51aa4ffdfbaad2b56c45c75290597ec29ee65748e338229fd395efc5772685a2",
+    "export_sha256": "bdc1b233ba60f19c34375ba65ea524fe64525ba7e632b99b42361fbcb01504d1"
+  },
+  "results/numerical/pair_similarities.csv": {
+    "source": "runs/q5/final_integration/q4_audit/q4_pair_similarities.csv",
+    "source_sha256": "45122dce8d54ac8f2a2771cbcea288542b12485120239538f2146a517e3c9d0c",
+    "export_sha256": "45122dce8d54ac8f2a2771cbcea288542b12485120239538f2146a517e3c9d0c"
+  },
+  "results/numerical/historical_clustering.csv": {
+    "source": "runs/q5/final_integration/q4_audit/q4_historical_comparison.csv",
+    "source_sha256": "9bc665b954b154a6806a89489365fb8f10a0541601f45e72ea83e996e535871e",
+    "export_sha256": "9bc665b954b154a6806a89489365fb8f10a0541601f45e72ea83e996e535871e"
+  },
+  "results/numerical/cluster_intersections.csv": {
+    "source": "runs/q5/final_integration/q4_audit/q4_name_value_intersections.csv",
+    "source_sha256": "8bb567c21014c03d1ceb164c7fd881f0683bec0e237f9692f281bb3ef1aaee92",
+    "export_sha256": "8bb567c21014c03d1ceb164c7fd881f0683bec0e237f9692f281bb3ef1aaee92"
+  },
+  "results/numerical/source_provenance.csv": {
+    "source": "runs/q5/final_integration/q4_audit/q4_source_provenance.csv",
+    "source_sha256": "437d31d4955c0db09279bf2e7c10307b871669179567dba9f77931160b6558fd",
+    "export_sha256": "437d31d4955c0db09279bf2e7c10307b871669179567dba9f77931160b6558fd"
+  },
+  "results/manual/reference_metrics.csv": {
+    "source": "runs/q5/final_integration/q6/q6_metrics.csv",
+    "source_sha256": "9b36cd1977792b7d86b5f08da7493e9ee76f45abae6be85d0c2d5137c8acf64f",
+    "export_sha256": "9b36cd1977792b7d86b5f08da7493e9ee76f45abae6be85d0c2d5137c8acf64f"
+  },
+  "results/manual/version_comparison.csv": {
+    "source": "runs/q5/final_integration/q6/q6_version_comparison.csv",
+    "source_sha256": "d53c15320d25c4b46d749cdc2c8ea17a171707adc36917a71e67bae10d3c3d3e",
+    "export_sha256": "d53c15320d25c4b46d749cdc2c8ea17a171707adc36917a71e67bae10d3c3d3e"
+  },
+  "results/manual/predictions.csv": {
+    "source": "runs/q5/final_integration/q6/q6_per_column.csv",
+    "source_sha256": "7c9bab473936a7507112475e1fa5a602f6d459e9bf75512c94166792b8a4c4e8",
+    "export_sha256": "1495be02fa5ab4d5fa7ca87e9809cec1bb8f4399963829f7497172dfbb1e6fe3"
+  },
+  "results/main/evaluation_config.yaml": {
+    "source": "runs/q5/expanded/subset-20/with-native-cascade/evaluated/config.yaml",
+    "source_sha256": "8d41fb83cec555d0298530c73a71a7a5c4690a4a8d49f9685969cc25616dd3ec",
+    "export_sha256": "8d41fb83cec555d0298530c73a71a7a5c4690a4a8d49f9685969cc25616dd3ec"
+  },
+  "results/tail/evaluation_config.yaml": {
+    "source": "runs/q5/expanded/subset-20/tail-ablation-b10/paired_20261207_150120/config.yaml",
+    "source_sha256": "bfa60732e8ed26441f9046ba43a2cd534e589e1770930c9d1eab2e4178a3496a",
+    "export_sha256": "bfa60732e8ed26441f9046ba43a2cd534e589e1770930c9d1eab2e4178a3496a"
+  },
+  "results/numerical/evaluation_config.yaml": {
+    "source": "runs/q5/final_integration/q4_shared/evaluated/config.yaml",
+    "source_sha256": "bc063df81ef93d1ed1fb80c671fe61daac567c771fc79b85e7149f9a9764de27",
+    "export_sha256": "bc063df81ef93d1ed1fb80c671fe61daac567c771fc79b85e7149f9a9764de27"
+  },
+  "results/pilot/evaluation_config.yaml": {
+    "source": "runs/q5/nyce_smoke/shared_pilot/config.yaml",
+    "source_sha256": "3ea27f9122b822c940b733d69e919a02ef1e18e4c323ef4358eb1fe6f29f7be3",
+    "export_sha256": "9103dc4dd27e26a7bcb3048423720a293ea9bc9f676e661fdbe02bab1ba79b90"
+  },
+  "data/manifests/NYC-E_subset-20.json": {
+    "source": "runs/expanded_experiments/manifests/NYC-E_subset-20.json",
+    "source_sha256": "dbbf8368d43caf6b318018be3ac8a3a6b93a3e8038e38b851d6311495c5672fb",
+    "export_sha256": "dbbf8368d43caf6b318018be3ac8a3a6b93a3e8038e38b851d6311495c5672fb"
+  },
+  "data/manifests/NYC-CG_subset-20.json": {
+    "source": "runs/expanded_experiments/manifests/NYC-CG_subset-20.json",
+    "source_sha256": "42a43dcb0e9fb088f7f1510cde359cb1862082569538fbffb4b98268ae723e2d",
+    "export_sha256": "42a43dcb0e9fb088f7f1510cde359cb1862082569538fbffb4b98268ae723e2d"
+  },
+  "results/controlled_reference/reused_predictions.json": {
+    "source": "runs/q5/expanded/subset-20/budgets-5-10-20/evaluated/column_evaluations.csv",
+    "source_sha256": "5080e5b408b08d6d0c9bf7b8e3b71cde9e9507c441ea03e5e4dec394c6e53fca",
+    "export_sha256": "c3391de9cc4c07c8b4d91130b15e93d441bab0bfc5f12c4edbb957b5314e822e"
+  },
+  "results/tail/reused_predictions.json": {
+    "source": "runs/q5/expanded/subset-20/tail-ablation-b10/paired_20261207_150120/column_evaluations.csv",
+    "source_sha256": "263f6cd3e02593ed8276e714ccc878f581f6701e40926a6bef6424eeffa8a701",
+    "export_sha256": "51b767a33ba537f7d7e57dde9e43b967fd0311cc48cb4a5b5b4929794b8769cc"
+  },
+  "results/tail/predictions.csv": {
+    "source": "runs/q5/expanded/subset-20/tail-ablation-b10/paired_20261207_150120/column_evaluations.csv",
+    "source_sha256": "263f6cd3e02593ed8276e714ccc878f581f6701e40926a6bef6424eeffa8a701",
+    "export_sha256": "e84bd36d6d20f808f621cadc17b0beeaefb8460a1a129ef2995a6e0b378b7492"
+  },
+  "results/main/native_sampling.csv": {
+    "sources": [
+      {
+        "source": "runs/expanded_experiments/NYC-E/subset-20/baseline_cascade/logs_ctd.jsonl",
+        "source_sha256": "fec1789ba16b823562a943b73217ffcf553d3e42a483c981c0f47c4a0e1b3baf"
+      },
+      {
+        "source": "runs/expanded_experiments/NYC-CG/subset-20/baseline_cascade/logs_ctd.jsonl",
+        "source_sha256": "098e895751a954f7f835c8b32330d46705129f12bb5dc3579a15ec89cf7a26c1"
+      }
+    ],
+    "export_sha256": "599c8bd1f076e25185c5091f186e2a3d2d9bc019e8e40357fd3b161ce92b76aa"
+  }
+}

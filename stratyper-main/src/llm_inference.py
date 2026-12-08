@@ -1,7 +1,7 @@
 from prompts import column_type_annotation, \
     closed_column_type_annotation, cluster_type_annotation_prompt, judge_column_type_prompt
 from utils import extract_dict_from_response, log_llm_call, get_client
-from ctd_sampling import sample_character_patterns
+from ctd_sampling import sample_character_patterns, sample_cluster_values
 import argparse
 import pandas as pd
 from tqdm import tqdm
@@ -10,6 +10,7 @@ import pickle as pkl
 from pandas.api.types import is_numeric_dtype
 from constants import NAN_VALUES
 import re
+from time import perf_counter
 from difflib import get_close_matches
 import yaml
 import numpy as np 
@@ -110,6 +111,7 @@ def closed_cta_single(file_path:str, log_path:str=None, api:str='ollama', model:
                       sampling:str='length', inverted_index:dict[str, set[str]]=None, num_rows:int=3, 
                       num_samples:int=5, temperature:float=0.3, refine_output:bool=True) -> tuple[dict[str, str], int, int]:
 
+    started = perf_counter()
     client = get_client(api)
 
     df = pd.read_csv(file_path, na_values=NAN_VALUES)
@@ -118,12 +120,17 @@ def closed_cta_single(file_path:str, log_path:str=None, api:str='ollama', model:
                                                                            numerical=is_numeric_dtype(df[column]), 
                                                                            inverted_index=inverted_index, multiple_types=False if is_numeric_dtype(df[column]) else True)
 
+    model_started = perf_counter()
     completion = request_completion(client, model, temperature, ccta_user_message)
+    model_seconds = perf_counter() - model_started
     response = completion.choices[0].message.content
 
     # Log the LLM call
     if log_path:
-        log_llm_call(logpath=log_path, prompt=ccta_user_message, response=response, model=model, filepath=file_path, column=column)
+        log_llm_call(logpath=log_path, prompt=ccta_user_message, response=response, model=model,
+                     filepath=file_path, column=column, input_tokens=completion.usage.prompt_tokens,
+                     output_tokens=completion.usage.completion_tokens, model_seconds=model_seconds,
+                     elapsed_seconds=perf_counter() - started)
 
     extracted_dict = extract_dict_from_response(response)
 
@@ -131,7 +138,7 @@ def closed_cta_single(file_path:str, log_path:str=None, api:str='ollama', model:
         response_types = list(extracted_dict.values())[0]
 
         if isinstance(response_types, list):
-            new_types = list(set(response_types).intersection(set(semantic_types)))
+            new_types = list({value for value in response_types if isinstance(value, str)}.intersection(semantic_types))
             extracted_dict = {list(extracted_dict.keys())[0]: new_types}
         else:
             if response_types in semantic_types:
@@ -150,50 +157,89 @@ def cluster_type_annotation(file_path:str, columns:list[tuple[str, str]], log_pa
                             sampling:str='length', context:str=None,
                             multiple_types:bool=False, whole_cluster:bool = False, temperature:float=0.3,
                             text_ctd_sampling_type:str=None, text_ctd_sample_budget:int=10,
-                            ctd_sampling_seed:int=0) -> tuple[tuple[str, str], int, int]:
+                             ctd_sampling_seed:int=0, text_ctd_sampling_scope:str='column',
+                             response_attempts:int=1, dataframes=None) -> tuple[tuple[str, str], int, int]:
     
+    started = perf_counter()
     client = get_client(api)
 
     dfs = []
+    table_column_names = []
     cols = []
     text_samples = {}
     sampled_columns = []
+    cluster_text_positions = []
+    cluster_values = None
     for position, (table, column) in enumerate(columns):
-        df = pd.read_csv(os.path.join(file_path, table), na_values=NAN_VALUES)
-        if text_ctd_sampling_type == 'character_pattern' and not is_numeric_dtype(df[column]):
-            values, typed = sample_character_patterns(df[column], text_ctd_sample_budget, ctd_sampling_seed, inverted_index)
-            text_samples[position] = values
-            sampled_columns.append({'table': table, 'column': column, 'values': values,
-                                    'count': len(values), 'typed_representatives': typed})
-        dfs.append(df)
+        df = dataframes[table] if dataframes is not None else pd.read_csv(os.path.join(file_path, table), na_values=NAN_VALUES)
+        if text_ctd_sampling_type and not is_numeric_dtype(df[column]):
+            if text_ctd_sampling_scope == 'cluster':
+                cluster_text_positions.append(position)
+            else:
+                values, typed = sample_character_patterns(df[column], text_ctd_sample_budget,
+                                                          ctd_sampling_seed, inverted_index)
+                text_samples[position] = values
+                sampled_columns.append({'table': table, 'column': column, 'values': values,
+                                        'count': len(values), 'typed_representatives': typed})
+        table_column_names.append(df.columns)
+        dfs.append(df[[column]] if dataframes is not None else df)
         cols.append(column)
+
+    ctd_sampling = None
+    if cluster_text_positions:
+        pool = (value for i in cluster_text_positions for value in dfs[i][cols[i]].dropna().astype(str).unique())
+        cluster_values, typed = sample_cluster_values(pool, text_ctd_sampling_type, text_ctd_sample_budget,
+                                                      ctd_sampling_seed, inverted_index)
+        ctd_sampling = {'method': text_ctd_sampling_type, 'seed': ctd_sampling_seed,
+                        'budget_per_cluster': text_ctd_sample_budget,
+                        'columns': [{'columns': [{'table': columns[i][0], 'column': cols[i]}
+                                                 for i in cluster_text_positions],
+                                     'values': cluster_values, 'count': len(cluster_values),
+                                     'typed_representatives': typed}]}
+    elif sampled_columns:
+        ctd_sampling = {'method': text_ctd_sampling_type, 'seed': ctd_sampling_seed,
+                        'budget_per_column': text_ctd_sample_budget, 'columns': sampled_columns}
 
     _, cluster_user_message = cluster_type_annotation_prompt(dfs, cols, num_samples=num_samples, semantic_types=semantic_types, 
                                                                                   sampling=sampling,
                                                                                   whole_cluster_samples=whole_cluster, multiple_types=multiple_types,
                                                                                   inverted_index=inverted_index, context=context,
-                                                                                  text_ctd_samples=text_samples)
+                                                                                  text_ctd_samples=text_samples,
+                                                                                  cluster_text_samples=cluster_values,
+                                                                                  cluster_text_positions=cluster_text_positions,
+                                                                                  table_column_names=table_column_names)
 
-    completion = request_completion(client, model, temperature, cluster_user_message)
-    response = completion.choices[0].message.content
-
-    # Log the LLM call
-    if log_path:
-        ctd_sampling = None
-        if sampled_columns:
-            ctd_sampling = {'method': text_ctd_sampling_type, 'seed': ctd_sampling_seed,
-                            'budget_per_column': text_ctd_sample_budget, 'columns': sampled_columns}
-        log_llm_call(logpath=log_path, prompt=cluster_user_message, response=response, model=model,
-                     ctd_sampling=ctd_sampling)
-
-    extracted_dict = extract_dict_from_response(response)
-
-    if not extracted_dict or 'answer' not in extracted_dict:
-        raise ValueError(f"CTD returned no answer for {columns}. Response: {response!r}")
-    input_tokens = completion.usage.prompt_tokens
-    output_tokens = completion.usage.completion_tokens
-
-    return extracted_dict, input_tokens, output_tokens
+    input_tokens = output_tokens = 0
+    for attempt in range(1, response_attempts + 1):
+        model_started = perf_counter()
+        completion = request_completion(client, model, temperature, cluster_user_message)
+        model_seconds = perf_counter() - model_started
+        response = completion.choices[0].message.content
+        extracted_dict = extract_dict_from_response(response)
+        valid = bool(extracted_dict and 'answer' in extracted_dict)
+        if valid and response_attempts > 1:
+            answer = extracted_dict['answer']
+            labels = answer if isinstance(answer, list) else [answer]
+            valid = all(isinstance(label, str) and bool(label.strip()) for label in labels)
+            if valid:
+                extracted_dict['answer'] = [label.strip() for label in labels if label.strip().casefold() != 'none']
+        input_tokens += completion.usage.prompt_tokens
+        output_tokens += completion.usage.completion_tokens
+        if log_path:
+            log_llm_call(logpath=log_path, prompt=cluster_user_message, response=response, model=model,
+                         ctd_sampling=ctd_sampling, cluster_columns=columns, input_tokens=completion.usage.prompt_tokens,
+                         output_tokens=completion.usage.completion_tokens, attempt=attempt, valid_answer=valid,
+                         exhausted_attempts=not valid and attempt == response_attempts,
+                         model_seconds=model_seconds, elapsed_seconds=perf_counter() - started)
+        if valid:
+            if response_attempts == 1 or extracted_dict['answer']:
+                return extracted_dict, input_tokens, output_tokens
+            return None, input_tokens, output_tokens
+        started = perf_counter()
+    if response_attempts > 1:
+        print(f'CTD deferred {len(columns)} columns after {response_attempts} unparseable replies. First column: {columns[0]}', flush=True)
+        return None, input_tokens, output_tokens
+    raise ValueError(f"CTD returned no answer for {columns}. Response: {response!r}")
      
 
 def judge_column_type(file_path:str, semantic_types:list[str],log_path:str=None, api:str='openrouter', model:str="openai/gpt-4.1-mini", column:str=None, 
@@ -229,7 +275,8 @@ def retrieve_seed_types(file_path:str, log_path_ctd:str, clusters:list[list[tupl
                         logpath_ccta_refinement:str=None, api_ccta_refinement:str=None, model_ccta_refinement:str=None, num_rows:int=None,
                         sampling:str='length', enforce_types:bool=False, temperature:float=0.3,
                         text_ctd_sampling_type:str=None, text_ctd_sample_budget:int=10,
-                        ctd_sampling_seed:int=0) -> tuple[dict[str, set[str]], dict[str, set[str]], dict[int, list[str]], int, int]:
+                        ctd_sampling_seed:int=0, text_ctd_sampling_scope:str='column',
+                        response_attempts:int=1, dataframes=None) -> tuple[dict[str, set[str]], dict[str, set[str]], dict[int, list[str]], int, int]:
       
     inverted_index = dict() # store semantic types associated with each value
     communities_types = dict()
@@ -244,7 +291,7 @@ def retrieve_seed_types(file_path:str, log_path_ctd:str, clusters:list[list[tupl
         community_values = set()
         numeric_flag = False
         non_numeric_flag = False
-        df_cache = {}
+        df_cache = dataframes if dataframes is not None else {}
         for column in community:
             fname_col, cname_col = column[0], column[1]
             if fname_col not in df_cache:
@@ -274,10 +321,14 @@ def retrieve_seed_types(file_path:str, log_path_ctd:str, clusters:list[list[tupl
             inverted_index=inverted_index, temperature=temperature, context=context,
             text_ctd_sampling_type=text_ctd_sampling_type,
             text_ctd_sample_budget=text_ctd_sample_budget, ctd_sampling_seed=ctd_sampling_seed,
+            text_ctd_sampling_scope=text_ctd_sampling_scope, response_attempts=response_attempts,
+            dataframes=dataframes,
         )
         total_input_seed += input_tokens
         total_output_seed += output_tokens
 
+        if response is None:
+            continue
         answer = response['answer']
         if not isinstance(answer, list):
             answer = [answer]

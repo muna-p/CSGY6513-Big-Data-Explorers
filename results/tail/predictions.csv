@@ -1,0 +1,1060 @@
+dataset,table,column,kind,method,source_entry_present,raw_labels_json,labels_json
+NYC-E,2017_Public_Data_File_Parents.csv,DBN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID"", ""Student ID"", ""Principal Identifier""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,2017_Public_Data_File_Parents.csv,DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code"", ""School Identifier""]","[""code"", ""id"", ""school identifier""]"
+NYC-E,2017_Public_Data_File_Parents.csv,DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier"", ""Numeric Code"", ""Response Rate Indicator"", ""Principal Identifier""]","[""numeric code"", ""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2017_Public_Data_File_Parents.csv,School Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2017_Public_Data_File_Parents.csv,School Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2017_Public_Data_File_Parents.csv,School Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""School Identifier"", ""Response Rate Indicator""]","[""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Parents.csv,Collaborative Teachers Score,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Collaborative Teachers Score,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Collaborative Teachers Score,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Effective School Leadership Score,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Effective School Leadership Score,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Effective School Leadership Score,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Rigorous Instruction Score,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Rigorous Instruction Score,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Rigorous Instruction Score,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Strong Family-Community Ties Score,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Strong Family-Community Ties Score,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Strong Family-Community Ties Score,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Trust Score,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Trust Score,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2017_Public_Data_File_Parents.csv,Trust Score,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2016_Public_Data_File_Student.csv,DBN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID"", ""Student ID"", ""Principal Identifier""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,2016_Public_Data_File_Student.csv,DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code"", ""School Identifier""]","[""code"", ""id"", ""school identifier""]"
+NYC-E,2016_Public_Data_File_Student.csv,DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier"", ""Numeric Code"", ""Response Rate Indicator"", ""Principal Identifier""]","[""numeric code"", ""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2016_Public_Data_File_Student.csv,School Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2016_Public_Data_File_Student.csv,School Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2016_Public_Data_File_Student.csv,School Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""School Identifier"", ""Response Rate Indicator""]","[""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2016_Public_Data_File_Student.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,Class_Size_Reduction_Projects.csv,Existing Site Identified,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Existing Site Identified,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Existing Site Identified,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,Class_Size_Reduction_Projects.csv,District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,Class_Size_Reduction_Projects.csv,District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,Class_Size_Reduction_Projects.csv,Project #,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier"", ""School ID"", ""Student ID""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,Class_Size_Reduction_Projects.csv,Project #,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""School Identifier""]","[""id"", ""school identifier""]"
+NYC-E,Class_Size_Reduction_Projects.csv,Project #,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,Class_Size_Reduction_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool""]","[""highschool""]"
+NYC-E,Class_Size_Reduction_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public School""]","[""public school""]"
+NYC-E,Class_Size_Reduction_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,Class_Size_Reduction_Projects.csv,Leased,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Leased,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Leased,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s42,True,"[""PrimarySchool"", ""MiddleSchool"", ""HighSchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,Class_Size_Reduction_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s21,True,"[""Geographic Location""]","[""geographic location""]"
+NYC-E,Class_Size_Reduction_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s84,True,"[""Geographic Location""]","[""geographic location""]"
+NYC-E,Class_Size_Reduction_Projects.csv,Forecast Capacity,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Forecast Capacity,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Forecast Capacity,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Design Start,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Design Start,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Design Start,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Constr Start,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Constr Start,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Constr Start,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Actual /Est.Compl,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Actual /Est.Compl,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Actual /Est.Compl,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Total Est.Cost,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Total Est.Cost,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Total Est.Cost,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,PreviousAppropriations,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,PreviousAppropriations,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,PreviousAppropriations,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,FundingReq'd,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,FundingReq'd,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,FundingReq'd,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Needed toComplete,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Needed toComplete,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Class_Size_Reduction_Projects.csv,Needed toComplete,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,DBN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID"", ""Student ID"", ""Principal Identifier""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code"", ""School Identifier""]","[""code"", ""id"", ""school identifier""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier"", ""Numeric Code"", ""Response Rate Indicator"", ""Principal Identifier""]","[""numeric code"", ""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,School Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,School Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,School Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""School Identifier"", ""Response Rate Indicator""]","[""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction:Instructional Core,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction:Instructional Core,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction:Instructional Core,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction:Systems for Improvement,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction:Systems for Improvement,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction:Systems for Improvement,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction: School Culture,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction: School Culture,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2013_-_2014_School_Survey_Data.csv,Percent Satisfaction: School Culture,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,District,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,School_Based_Programs_by_Borough.csv,District,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,School_Based_Programs_by_Borough.csv,District,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Borough,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Borough,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public School""]","[""public school""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Borough,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Building ID,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Building ID,textual,controlled_character_pattern_tail_b10_s21,True,"[""Code""]","[""code""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Building ID,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Org ID,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Org ID,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Org ID,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,School_Based_Programs_by_Borough.csv,School,textual,controlled_character_pattern_tail_b10_s42,True,"[""School"", ""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool"", ""school""]"
+NYC-E,School_Based_Programs_by_Borough.csv,School,textual,controlled_character_pattern_tail_b10_s21,True,"[""School"", ""High School"", ""Middle School"", ""Elementary School"", ""Special Education School"", ""Public School""]","[""elementary school"", ""high school"", ""middle school"", ""public school"", ""school"", ""special education school""]"
+NYC-E,School_Based_Programs_by_Borough.csv,School,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Project #,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier"", ""School ID"", ""Student ID""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Project #,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""School Identifier""]","[""id"", ""school identifier""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Project #,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,School_Based_Programs_by_Borough.csv,Description,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,Description,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,Description,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,FY,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,FY,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,FY,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,Total,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,Total,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,School_Based_Programs_by_Borough.csv,Total,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Cancelled_Projects.csv,District,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,Cancelled_Projects.csv,District,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,Cancelled_Projects.csv,District,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,Cancelled_Projects.csv,Bld ID,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier"", ""School ID""]","[""principal identifier"", ""school id""]"
+NYC-E,Cancelled_Projects.csv,Bld ID,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code""]","[""code"", ""id""]"
+NYC-E,Cancelled_Projects.csv,Bld ID,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""Numeric Code""]","[""numeric code"", ""principal identifier""]"
+NYC-E,Cancelled_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s42,True,"[""School"", ""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool"", ""school""]"
+NYC-E,Cancelled_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s21,True,"[""School"", ""High School"", ""Middle School"", ""Elementary School"", ""Special Education School"", ""Public School""]","[""elementary school"", ""high school"", ""middle school"", ""public school"", ""school"", ""special education school""]"
+NYC-E,Cancelled_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,Cancelled_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s42,True,"[""PrimarySchool"", ""MiddleSchool"", ""HighSchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,Cancelled_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s21,True,"[""Geographic Location""]","[""geographic location""]"
+NYC-E,Cancelled_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s84,True,"[""Geographic Location""]","[""geographic location""]"
+NYC-E,Cancelled_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,Cancelled_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s21,True,"[""Elementary School"", ""High School"", ""Middle School"", ""Public School""]","[""elementary school"", ""high school"", ""middle school"", ""public school""]"
+NYC-E,Cancelled_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,Cancelled_Projects.csv,Reason,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Cancelled_Projects.csv,Reason,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Cancelled_Projects.csv,Reason,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,DBN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID"", ""Student ID"", ""Principal Identifier""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,2017_Public_Data_File_Student.csv,DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code"", ""School Identifier""]","[""code"", ""id"", ""school identifier""]"
+NYC-E,2017_Public_Data_File_Student.csv,DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier"", ""Numeric Code"", ""Response Rate Indicator"", ""Principal Identifier""]","[""numeric code"", ""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2017_Public_Data_File_Student.csv,School Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2017_Public_Data_File_Student.csv,School Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2017_Public_Data_File_Student.csv,School Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""School Identifier"", ""Response Rate Indicator""]","[""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Parent Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Teacher Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Total Student Response Rate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Parent Percent Positive,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Parent Percent Positive,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Parent Percent Positive,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Teacher Percent Positive,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Teacher Percent Positive,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Teacher Percent Positive,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Student Percent Positive,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Student Percent Positive,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Student Percent Positive,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 1,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 1,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 1,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 2,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 2,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 2,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 3,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 3,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 3,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 4,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 4,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 4,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 5,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 5,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2017_Public_Data_File_Student.csv,Element Percent Positive 5,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Borough,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier"", ""School ID""]","[""principal identifier"", ""school id""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Borough,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Borough,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Geographic District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Geographic District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Geographic District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Bldg Code,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID""]","[""school id""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Bldg Code,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Bldg Code,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Break Concat,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID""]","[""school id""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Break Concat,textual,controlled_character_pattern_tail_b10_s21,True,"[""Code""]","[""code""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Break Concat,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,CC District,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,CC District,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,CC District,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Org ID,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Org ID,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Org ID,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Org Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Org Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Org Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Meal,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Meal,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Meal,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Number of Periods,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Number of Periods,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_-_2016_Local_Law_60_Meal_Periods.csv,Number of Periods,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,BN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID""]","[""school id""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,BN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,BN,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,SCHOOL NAME,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,SCHOOL NAME,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,SCHOOL NAME,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""School Identifier"", ""Response Rate Indicator""]","[""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,PROGRESS REPORT TYPE,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""MiddleSchool""]","[""highschool"", ""middleschool""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,PROGRESS REPORT TYPE,textual,controlled_character_pattern_tail_b10_s21,True,"[""High School"", ""Elementary School""]","[""elementary school"", ""high school""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,PROGRESS REPORT TYPE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2009-10 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2009-10 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2009-10 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2008-09 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2008-09 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2008-09 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2007-08 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2007-08 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2007-08 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2006-07 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2006-07 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv,2006-07 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,Advanced_Projects.csv,District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,Advanced_Projects.csv,District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,Advanced_Projects.csv,District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,Advanced_Projects.csv,Building ID,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,Advanced_Projects.csv,Building ID,textual,controlled_character_pattern_tail_b10_s21,True,"[""Code""]","[""code""]"
+NYC-E,Advanced_Projects.csv,Building ID,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,Advanced_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s42,True,"[""School"", ""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool"", ""school""]"
+NYC-E,Advanced_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s21,True,"[""School"", ""High School"", ""Middle School"", ""Elementary School"", ""Special Education School"", ""Public School""]","[""elementary school"", ""high school"", ""middle school"", ""public school"", ""school"", ""special education school""]"
+NYC-E,Advanced_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,Advanced_Projects.csv,Borough,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,Advanced_Projects.csv,Borough,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public School""]","[""public school""]"
+NYC-E,Advanced_Projects.csv,Borough,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,Advanced_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Advanced_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Advanced_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,DBN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID"", ""Student ID"", ""Principal Identifier""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code"", ""School Identifier""]","[""code"", ""id"", ""school identifier""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier"", ""Numeric Code"", ""Response Rate Indicator"", ""Principal Identifier""]","[""numeric code"", ""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,DISTRICT,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,DISTRICT,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,DISTRICT,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,SCHOOL,textual,controlled_character_pattern_tail_b10_s42,True,"[""MiddleSchool"", ""PrimarySchool""]","[""middleschool"", ""primaryschool""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,SCHOOL,textual,controlled_character_pattern_tail_b10_s21,True,"[""Middle School"", ""Public School"", ""Elementary School""]","[""elementary school"", ""middle school"", ""public school""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,SCHOOL,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,PRINCIPAL,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,PRINCIPAL,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,PRINCIPAL,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,PROGRESS REPORT TYPE,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""MiddleSchool""]","[""highschool"", ""middleschool""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,PROGRESS REPORT TYPE,textual,controlled_character_pattern_tail_b10_s21,True,"[""High School"", ""Elementary School""]","[""elementary school"", ""high school""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,PROGRESS REPORT TYPE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,SCHOOL LEVEL*,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""PrimarySchool""]","[""highschool"", ""primaryschool""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,SCHOOL LEVEL*,textual,controlled_character_pattern_tail_b10_s21,True,"[""Middle School"", ""High School"", ""Elementary School""]","[""elementary school"", ""high school"", ""middle school""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,SCHOOL LEVEL*,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,PEER INDEX*,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,PEER INDEX*,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,PEER INDEX*,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 OVERALL GRADE,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 OVERALL GRADE,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 OVERALL GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 OVERALL SCORE,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 OVERALL SCORE,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 OVERALL SCORE,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ENVIRONMENT CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ENVIRONMENT CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ENVIRONMENT CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ENVIRONMENT GRADE,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ENVIRONMENT GRADE,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ENVIRONMENT GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PERFORMANCE CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PERFORMANCE CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PERFORMANCE CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PERFORMANCE GRADE,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PERFORMANCE GRADE,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PERFORMANCE GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PROGRESS CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PROGRESS CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PROGRESS CATEGORY SCORE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PROGRESS GRADE,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PROGRESS GRADE,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 PROGRESS GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ADDITIONAL CREDIT,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ADDITIONAL CREDIT,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2010-2011 ADDITIONAL CREDIT,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2010_-_2011_School_Progress_Report.csv,2009-10 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2009-10 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2010_-_2011_School_Progress_Report.csv,2009-10 PROGRESS REPORT GRADE,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,DBN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID"", ""Student ID"", ""Principal Identifier""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code"", ""School Identifier""]","[""code"", ""id"", ""school identifier""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier"", ""Numeric Code"", ""Response Rate Indicator"", ""Principal Identifier""]","[""numeric code"", ""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of Full Time Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of Full Time Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of Full Time Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of F Status Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of F Status Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of F Status Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of Itinerant Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of Itinerant Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,# of Itinerant Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Sum of F Status and Itinerant Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Sum of F Status and Itinerant Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Sum of F Status and Itinerant Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Total # of Part Time and Full Time Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Total # of Part Time and Full Time Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Total # of Part Time and Full Time Teachers with Health Licenses,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Location Code,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID""]","[""school id""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Location Code,textual,controlled_character_pattern_tail_b10_s21,True,"[""Code""]","[""code""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Location Code,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,School Level,textual,controlled_character_pattern_tail_b10_s42,True,"[""PrimarySchool"", ""MiddleSchool"", ""HighSchool"", ""EARLY CHILDHOOD""]","[""early childhood"", ""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,School Level,textual,controlled_character_pattern_tail_b10_s21,True,"[""Elementary School"", ""High School"", ""Middle School"", ""Public School""]","[""elementary school"", ""high school"", ""middle school"", ""public school""]"
+NYC-E,2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv,School Level,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,DBN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID"", ""Student ID"", ""Principal Identifier""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code"", ""School Identifier""]","[""code"", ""id"", ""school identifier""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier"", ""Numeric Code"", ""Response Rate Indicator"", ""Principal Identifier""]","[""numeric code"", ""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,School Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,School Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,School Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""School Identifier"", ""Response Rate Indicator""]","[""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,CTE Designated High School,other,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,CTE Designated High School,other,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,CTE Designated High School,other,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,Category,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,Category,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,Category,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,N Students Enrolled in Schools Offering CTE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,N Students Enrolled in Schools Offering CTE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,N Students Enrolled in Schools Offering CTE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,N Students Enrolled in CTE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,N Students Enrolled in CTE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,N Students Enrolled in CTE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,% Students Enrolled in CTE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,% Students Enrolled in CTE,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2018-2019_Career_and_Technical_Education_Report_Law_174.csv,% Students Enrolled in CTE,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Added_Projects.csv,District,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,Added_Projects.csv,District,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,Added_Projects.csv,District,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,Added_Projects.csv,Bldg ID,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier"", ""School ID""]","[""principal identifier"", ""school id""]"
+NYC-E,Added_Projects.csv,Bldg ID,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code""]","[""code"", ""id""]"
+NYC-E,Added_Projects.csv,Bldg ID,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""Numeric Code""]","[""numeric code"", ""principal identifier""]"
+NYC-E,Added_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s42,True,"[""School"", ""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool"", ""school""]"
+NYC-E,Added_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s21,True,"[""School"", ""High School"", ""Middle School"", ""Elementary School"", ""Special Education School"", ""Public School""]","[""elementary school"", ""high school"", ""middle school"", ""public school"", ""school"", ""special education school""]"
+NYC-E,Added_Projects.csv,School,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,Added_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s42,True,"[""PrimarySchool"", ""MiddleSchool"", ""HighSchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,Added_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s21,True,"[""Geographic Location""]","[""geographic location""]"
+NYC-E,Added_Projects.csv,Boro,textual,controlled_character_pattern_tail_b10_s84,True,"[""Geographic Location""]","[""geographic location""]"
+NYC-E,Added_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,Added_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s21,True,"[""Elementary School"", ""High School"", ""Middle School"", ""Public School""]","[""elementary school"", ""high school"", ""middle school"", ""public school""]"
+NYC-E,Added_Projects.csv,Program Category,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,School DBN,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,School DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""Code""]","[""code""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,School DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Community School District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,School Level,textual,controlled_character_pattern_tail_b10_s42,True,"[""PrimarySchool"", ""MiddleSchool"", ""HighSchool"", ""EARLY CHILDHOOD""]","[""early childhood"", ""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,School Level,textual,controlled_character_pattern_tail_b10_s21,True,"[""Elementary School"", ""High School"", ""Middle School"", ""Public School""]","[""elementary school"", ""high school"", ""middle school"", ""public school""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,School Level,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Full Time Health Teachers,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Full Time Health Teachers,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Full Time Health Teachers,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,F Status Health Teachers,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,F Status Health Teachers,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,F Status Health Teachers,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Itinerant Health Teachers,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Itinerant Health Teachers,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Itinerant Health Teachers,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Sum of F Status and Itinerant,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Sum of F Status and Itinerant,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Sum of F Status and Itinerant,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Total Part Time and Full Time Health Teachers,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Total Part Time and Full Time Health Teachers,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Percentage""]","[""percentage""]"
+NYC-E,2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv,Total Part Time and Full Time Health Teachers,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Percentage""]","[""percentage""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,DISTRICT,textual,controlled_character_pattern_tail_b10_s42,True,"[""Student ID""]","[""student id""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,DISTRICT,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,DISTRICT,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,SCHOOL,textual,controlled_character_pattern_tail_b10_s42,True,"[""PrimarySchool""]","[""primaryschool""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,SCHOOL,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public School""]","[""public school""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,SCHOOL,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BOROUGH,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BOROUGH,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public School""]","[""public school""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BOROUGH,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,ADDRESS,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,ADDRESS,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,ADDRESS,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Number of Seats,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Number of Seats,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Number of Seats,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Anticipated Opening,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Anticipated Opening,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Anticipated Opening,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Postcode,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Postcode,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Postcode,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Latitude,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Latitude,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Latitude,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Longitude,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Longitude,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Longitude,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Community Board,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Community Board,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Community Board,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Council District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Council District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Council District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BIN,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BIN,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BIN,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BBL,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BBL,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,BBL,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Census Tract (2020),numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Census Tract (2020),numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Census Tract (2020),numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Neighborhood Tabulation Area (NTA) (2020),textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Neighborhood Tabulation Area (NTA) (2020),textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,Capacity_Projects_in_Process_Site_Locations.csv,Neighborhood Tabulation Area (NTA) (2020),textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Borough,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier"", ""School ID""]","[""principal identifier"", ""school id""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Borough,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Borough,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Geographic District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Geographic District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Geographic District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,City Council District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Bldg ID,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier"", ""School ID""]","[""principal identifier"", ""school id""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Bldg ID,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code""]","[""code"", ""id""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Bldg ID,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier"", ""Numeric Code""]","[""numeric code"", ""principal identifier""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Bldg Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID""]","[""school id""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Bldg Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""Code""]","[""code""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Bldg Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Numeric Code""]","[""numeric code""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Org ID,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Org ID,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID""]","[""id""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Org ID,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Org Name,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Org Name,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Org Name,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Room Category,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Room Category,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Room Category,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Shared?,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Shared?,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,Shared?,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,# of Rooms,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,# of Rooms,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_2016_Local_Law_60_Summary.csv,# of Rooms,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Borough,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""MiddleSchool"", ""PrimarySchool""]","[""highschool"", ""middleschool"", ""primaryschool""]"
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Borough,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public School""]","[""public school""]"
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Borough,textual,controlled_character_pattern_tail_b10_s84,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC),numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC),numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC),numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Development,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Development,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Development,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC) 1,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC) 1,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC) 1,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Council District,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Council District,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Council District,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC) 2,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC) 2,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2018_Local_Law_163_TASC_Report.csv,Number of public housing residents who passed the Test Assessing Secondary Completion (TASC) 2,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,DBN,textual,controlled_character_pattern_tail_b10_s42,True,"[""School ID"", ""Student ID"", ""Principal Identifier""]","[""principal identifier"", ""school id"", ""student id""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,DBN,textual,controlled_character_pattern_tail_b10_s21,True,"[""ID"", ""Code"", ""School Identifier""]","[""code"", ""id"", ""school identifier""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,DBN,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier"", ""Numeric Code"", ""Response Rate Indicator"", ""Principal Identifier""]","[""numeric code"", ""principal identifier"", ""response rate indicator"", ""school identifier""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,LOCATION NAME,textual,controlled_character_pattern_tail_b10_s42,True,"[""Principal Identifier""]","[""principal identifier""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,LOCATION NAME,textual,controlled_character_pattern_tail_b10_s21,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,LOCATION NAME,textual,controlled_character_pattern_tail_b10_s84,True,"[""School Identifier""]","[""school identifier""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,LOCATION CATEGORY,textual,controlled_character_pattern_tail_b10_s42,True,"[""HighSchool"", ""PrimarySchool""]","[""highschool"", ""primaryschool""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,LOCATION CATEGORY,textual,controlled_character_pattern_tail_b10_s21,True,"[""High School"", ""Elementary School""]","[""elementary school"", ""high school""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,LOCATION CATEGORY,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,ADMINISTRATIVE DISTRICT,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,ADMINISTRATIVE DISTRICT,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,ADMINISTRATIVE DISTRICT,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Geographic District""]","[""geographic district""]"
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,REMOVALS,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,REMOVALS,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,REMOVALS,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,PRINCIPAL,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,PRINCIPAL,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,PRINCIPAL,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,SUPERINTENDENT,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,SUPERINTENDENT,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,SUPERINTENDENT,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,EXPULSIONS,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,EXPULSIONS,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv,EXPULSIONS,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,Administrative_District_Code,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,Administrative_District_Code,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,Administrative_District_Code,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,PRINCIPAL,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,PRINCIPAL,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,PRINCIPAL,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,REMOVAL,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,REMOVAL,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,REMOVAL,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,SUPERINTENDENT,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,SUPERINTENDENT,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,SUPERINTENDENT,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,TOTAL REMOVALS/SUSPENSIONS,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,TOTAL REMOVALS/SUSPENSIONS,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-E,2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv,TOTAL REMOVALS/SUSPENSIONS,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Capital_Awards.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Capital_Awards.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Capital_Awards.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Capital_Awards.csv,ORGANIZATION,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Capital_Awards.csv,ORGANIZATION,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Capital_Awards.csv,ORGANIZATION,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Capital_Awards.csv,CAPITAL PROJECT,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Capital_Awards.csv,CAPITAL PROJECT,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Capital_Awards.csv,CAPITAL PROJECT,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Capital_Awards.csv,FUNDING,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Capital_Awards.csv,FUNDING,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Capital_Awards.csv,FUNDING,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Capital_Awards.csv,COMMUNITY DISTRICT,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Capital_Awards.csv,COMMUNITY DISTRICT,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Capital_Awards.csv,COMMUNITY DISTRICT,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,AGENCY CODE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,AGENCY CODE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Personnel Count""]","[""personnel count""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,AGENCY CODE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Fiscal Value""]","[""fiscal value""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,AGENCY NAME,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,AGENCY NAME,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,AGENCY NAME,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,FUNDING,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,FUNDING,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,FUNDING,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,HEADCOUNT,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,HEADCOUNT,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Headcount_Actuals_By_Funding_Source.csv,HEADCOUNT,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency Code,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency Code,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Personnel Count""]","[""personnel count""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency Code,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Fiscal Value""]","[""fiscal value""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency,textual,controlled_character_pattern_tail_b10_s42,True,"[""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Local Government Unit""]","[""government agency"", ""local government unit""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Unit of Appropriation,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Unit of Appropriation,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Unit of Appropriation,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Appropriation Type,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Appropriation Type,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Appropriation Type,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,"Expenditures - Previous FY ($000,000)",textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator""]","[""financial indicator""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,"Expenditures - Previous FY ($000,000)",textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric""]","[""numeric""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,"Expenditures - Previous FY ($000,000)",textual,controlled_character_pattern_tail_b10_s84,True,"[""Financial Value""]","[""financial value""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,"Financial Plan - Current FY ($000,000)",textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator""]","[""financial indicator""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,"Financial Plan - Current FY ($000,000)",textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric""]","[""numeric""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,"Financial Plan - Current FY ($000,000)",textual,controlled_character_pattern_tail_b10_s84,True,"[""Financial Value""]","[""financial value""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Applicable MMR Goals,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Applicable MMR Goals,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Applicable MMR Goals,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Notes,textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator"", ""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""financial indicator"", ""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Notes,textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric"", ""Timestamp"", ""Department Name"", ""Financial"", ""Government Agency"", ""Public Service Organization""]","[""department name"", ""financial"", ""government agency"", ""numeric"", ""public service organization"", ""timestamp""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv,Notes,textual,controlled_character_pattern_tail_b10_s84,True,"[""Department"", ""Financial Value"", ""Government Agency""]","[""department"", ""financial value"", ""government agency""]"
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",ACUTAL\FORECAST,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",ACUTAL\FORECAST,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",ACUTAL\FORECAST,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",TYPE,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",TYPE,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",TYPE,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",AVERAGE HEADCOUNT,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",AVERAGE HEADCOUNT,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,"Total_City,_Transit_and_Housing_Police_Force_Headcount.csv",AVERAGE HEADCOUNT,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,subway_line_used_most_often,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,subway_line_used_most_often,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,subway_line_used_most_often,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,use_of_subway_frequency,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,use_of_subway_frequency,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,use_of_subway_frequency,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,get_to_subway_via,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,get_to_subway_via,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,get_to_subway_via,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,primary_use_of_subway,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,primary_use_of_subway,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,primary_use_of_subway,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,average_length_subway_ride,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,average_length_subway_ride,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,average_length_subway_ride,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,overall_satisfaction,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,overall_satisfaction,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,overall_satisfaction,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,frequency_of_delays,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,frequency_of_delays,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,frequency_of_delays,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,approximate_delay_duration,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,approximate_delay_duration,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,approximate_delay_duration,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,alternative_transport,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,alternative_transport,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,alternative_transport,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,frequency_of_rerouting,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,frequency_of_rerouting,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,frequency_of_rerouting,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,top_three_complaints,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,top_three_complaints,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,top_three_complaints,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,most_common_reason_for_delay,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,most_common_reason_for_delay,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,most_common_reason_for_delay,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,is_subway_affordable,other,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,is_subway_affordable,other,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,is_subway_affordable,other,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,opinion_on_increased_fares,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,opinion_on_increased_fares,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,opinion_on_increased_fares,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,submitted_at,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,submitted_at,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,submitted_at,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,survey_stop_borough,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,survey_stop_borough,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,survey_stop_borough,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,survey_stop_location,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,survey_stop_location,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,survey_stop_location,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,zip_code,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,zip_code,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,zip_code,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,collection_method,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,collection_method,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,2019_Subway_Rider_Survey.csv,collection_method,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,AGENCY NAME,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,AGENCY NAME,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,AGENCY NAME,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,EXPENSE,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,EXPENSE,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,EXPENSE,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,CAPITAL REPAIR,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,CAPITAL REPAIR,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,CAPITAL REPAIR,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,CAPITAL MITIGATION,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,CAPITAL MITIGATION,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv,CAPITAL MITIGATION,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Agency,textual,controlled_character_pattern_tail_b10_s42,True,"[""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Agency,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Local Government Unit""]","[""government agency"", ""local government unit""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Agency,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Resource indicators,textual,controlled_character_pattern_tail_b10_s42,True,"[""Resource indicators""]","[""resource indicators""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Resource indicators,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Resource indicators,textual,controlled_character_pattern_tail_b10_s84,True,"[""Public Service Organization""]","[""public service organization""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Previous FY Actual,textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator""]","[""financial indicator""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Previous FY Actual,textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric""]","[""numeric""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Previous FY Actual,textual,controlled_character_pattern_tail_b10_s84,True,"[""Financial Value""]","[""financial value""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY Plan,textual,controlled_character_pattern_tail_b10_s42,True,"[""Resource indicators""]","[""resource indicators""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY Plan,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public Service Organization""]","[""public service organization""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY Plan,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY Updated Plan,textual,controlled_character_pattern_tail_b10_s42,True,"[""Resource indicators""]","[""resource indicators""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY Updated Plan,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public Service Organization""]","[""public service organization""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY Updated Plan,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Next FY Plan,textual,controlled_character_pattern_tail_b10_s42,True,"[""Resource indicators""]","[""resource indicators""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Next FY Plan,textual,controlled_character_pattern_tail_b10_s21,True,"[""Public Service Organization""]","[""public service organization""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Next FY Plan,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Previous FY 4-Month Actual,textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator""]","[""financial indicator""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Previous FY 4-Month Actual,textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric"", ""Financial""]","[""financial"", ""numeric""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Previous FY 4-Month Actual,textual,controlled_character_pattern_tail_b10_s84,True,"[""Financial Value""]","[""financial value""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY 4-Month Actual,textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator""]","[""financial indicator""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY 4-Month Actual,textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric"", ""Financial""]","[""financial"", ""numeric""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Current FY 4-Month Actual,textual,controlled_character_pattern_tail_b10_s84,True,"[""Financial Value""]","[""financial value""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Notes,textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator"", ""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""financial indicator"", ""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Notes,textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric"", ""Timestamp"", ""Department Name"", ""Financial"", ""Government Agency"", ""Public Service Organization""]","[""department name"", ""financial"", ""government agency"", ""numeric"", ""public service organization"", ""timestamp""]"
+NYC-CG,Preliminary_Mayor's_Management_Report_Agency_Resources.csv,Notes,textual,controlled_character_pattern_tail_b10_s84,True,"[""Department"", ""Financial Value"", ""Government Agency""]","[""department"", ""financial value"", ""government agency""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SCHEDULE,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SCHEDULE,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SCHEDULE,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SCHEDULE NAME,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SCHEDULE NAME,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SCHEDULE NAME,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SECTION NUMBER,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SECTION NUMBER,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SECTION NUMBER,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SECTION NAME,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SECTION NAME,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,SECTION NAME,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,LINE NUMBER,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,LINE NUMBER,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,LINE NUMBER,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,LINE DESCRIPTION,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,LINE DESCRIPTION,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,LINE DESCRIPTION,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 1,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 1,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 1,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 2,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 2,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 2,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 3,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 3,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 3,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 4,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 4,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,FISCAL YEAR 4,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,UNITS,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,UNITS,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,UNITS,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,NOTES,textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator"", ""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""financial indicator"", ""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,NOTES,textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric"", ""Timestamp"", ""Department Name"", ""Financial"", ""Government Agency"", ""Public Service Organization""]","[""department name"", ""financial"", ""government agency"", ""numeric"", ""public service organization"", ""timestamp""]"
+NYC-CG,Debt_Affordability_Statement_Schedules.csv,NOTES,textual,controlled_character_pattern_tail_b10_s84,True,"[""Department"", ""Financial Value"", ""Government Agency""]","[""department"", ""financial value"", ""government agency""]"
+NYC-CG,Projected_Citywide_Energy_Cost.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""date""]","[""date""]"
+NYC-CG,Projected_Citywide_Energy_Cost.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Projected_Citywide_Energy_Cost.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Projected_Citywide_Energy_Cost.csv,TYPE,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Projected_Citywide_Energy_Cost.csv,TYPE,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Projected_Citywide_Energy_Cost.csv,TYPE,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Projected_Citywide_Energy_Cost.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Projected_Citywide_Energy_Cost.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Projected_Citywide_Energy_Cost.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Projected_Citywide_Energy_Cost.csv,AMOUNT,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Projected_Citywide_Energy_Cost.csv,AMOUNT,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Projected_Citywide_Energy_Cost.csv,AMOUNT,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Agency,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,Automations_Dashboard.csv,Agency,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,Automations_Dashboard.csv,Agency,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,Automations_Dashboard.csv,Description,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Description,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Description,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Request Type,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Request Type,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Request Type,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Status,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Status,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Status,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Automations_Dashboard.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,Automations_Dashboard.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Automations_Dashboard.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Automations_Dashboard.csv,Notes,textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator"", ""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""financial indicator"", ""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,Automations_Dashboard.csv,Notes,textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric"", ""Timestamp"", ""Department Name"", ""Financial"", ""Government Agency"", ""Public Service Organization""]","[""department name"", ""financial"", ""government agency"", ""numeric"", ""public service organization"", ""timestamp""]"
+NYC-CG,Automations_Dashboard.csv,Notes,textual,controlled_character_pattern_tail_b10_s84,True,"[""Department"", ""Financial Value"", ""Government Agency""]","[""department"", ""financial value"", ""government agency""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_id,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_id,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_id,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,organization_id,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,organization_id,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,organization_id,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,agency_id,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,agency_id,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,agency_id,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,agency_name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,agency_name,textual,controlled_character_pattern_tail_b10_s21,True,"[""Local Government Unit"", ""Government Agency""]","[""government agency"", ""local government unit""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,agency_name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,service_id,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,service_id,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,service_id,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_number,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_number,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_number,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,fiscal_year,textual,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,fiscal_year,textual,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,fiscal_year,textual,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_amount,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_amount,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_amount,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_end,textual,controlled_character_pattern_tail_b10_s42,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_end,textual,controlled_character_pattern_tail_b10_s21,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_end,textual,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_start,textual,controlled_character_pattern_tail_b10_s42,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_start,textual,controlled_character_pattern_tail_b10_s21,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv,contract_start,textual,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Government_Publication_-_Required_Reports.csv,Agency,textual,controlled_character_pattern_tail_b10_s42,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Government_Publication_-_Required_Reports.csv,Agency,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Government_Publication_-_Required_Reports.csv,Agency,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Government_Publication_-_Required_Reports.csv,Name,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Name,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Name,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Description,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Description,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Description,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Frequency,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Frequency,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Frequency,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Local Law,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Local Law,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Local Law,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Charter Code,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Charter Code,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Charter Code,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,Last Published Date,textual,controlled_character_pattern_tail_b10_s42,True,"[""Date"", ""Timestamp""]","[""date"", ""timestamp""]"
+NYC-CG,Government_Publication_-_Required_Reports.csv,Last Published Date,textual,controlled_character_pattern_tail_b10_s21,True,"[""Date"", ""Timestamp""]","[""date"", ""timestamp""]"
+NYC-CG,Government_Publication_-_Required_Reports.csv,Last Published Date,textual,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Government_Publication_-_Required_Reports.csv,See All Reports,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,See All Reports,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Government_Publication_-_Required_Reports.csv,See All Reports,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Agency Number,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Agency Number,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Personnel Count""]","[""personnel count""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Agency Number,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Fiscal Value""]","[""fiscal value""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Personnel Type Code,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Personnel Type Code,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Personnel Type Code,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Personnel Type Name,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Personnel Type Name,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Personnel Type Name,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Code for Full-Time & FTEs,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Code for Full-Time & FTEs,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Code for Full-Time & FTEs,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Full-Time/Full-Time Equivalents/ FT + FTE Positions,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Full-Time/Full-Time Equivalents/ FT + FTE Positions,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Full-Time/Full-Time Equivalents/ FT + FTE Positions,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,City Funded Headcount,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,City Funded Headcount,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Personnel Count""]","[""personnel count""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,City Funded Headcount,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Personnel Type""]","[""personnel type""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,IFA Funded Headcount,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,IFA Funded Headcount,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Personnel Count""]","[""personnel count""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,IFA Funded Headcount,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Personnel Type""]","[""personnel type""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,CD Funded Headcount,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,CD Funded Headcount,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,CD Funded Headcount,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Other Funded Headcount,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Other Funded Headcount,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Personnel Count""]","[""personnel count""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Other Funded Headcount,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Personnel Type""]","[""personnel type""]"
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Total,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Total,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv,Total,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,DOE_Funding_Sources.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,DOE_Funding_Sources.csv,PUBLICATION DATE,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,DOE_Funding_Sources.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,DOE_Funding_Sources.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,FISCAL YEAR,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,ACTUAL/FORECAST,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,ACTUAL/FORECAST,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,ACTUAL/FORECAST,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,SOURCE,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,SOURCE,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,SOURCE,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,AMOUNT,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,AMOUNT,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,DOE_Funding_Sources.csv,AMOUNT,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Reporting Fiscal Year,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Agency,textual,controlled_character_pattern_tail_b10_s42,True,"[""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Agency,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Local Government Unit""]","[""government agency"", ""local government unit""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Agency,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Resource Indicators,textual,controlled_character_pattern_tail_b10_s42,True,"[""Resource indicators""]","[""resource indicators""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Resource Indicators,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Resource Indicators,textual,controlled_character_pattern_tail_b10_s84,True,"[""Public Service Organization""]","[""public service organization""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Current FY Projected Actual (Not Yet Finalized),textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator""]","[""financial indicator""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Current FY Projected Actual (Not Yet Finalized),textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric""]","[""numeric""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Current FY Projected Actual (Not Yet Finalized),textual,controlled_character_pattern_tail_b10_s84,True,"[""Financial Value""]","[""financial value""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Current FY  (Authorized Budget Level),textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator""]","[""financial indicator""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Current FY  (Authorized Budget Level),textual,controlled_character_pattern_tail_b10_s21,True,"[""Financial"", ""Numeric""]","[""financial"", ""numeric""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Current FY  (Authorized Budget Level),textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Next FY  (Authorized Budget Level),textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator""]","[""financial indicator""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Next FY  (Authorized Budget Level),textual,controlled_character_pattern_tail_b10_s21,True,"[""Financial"", ""Numeric""]","[""financial"", ""numeric""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Next FY  (Authorized Budget Level),textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,5yr Trend,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,5yr Trend,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,5yr Trend,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Notes,textual,controlled_character_pattern_tail_b10_s42,True,"[""Financial Indicator"", ""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""financial indicator"", ""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Notes,textual,controlled_character_pattern_tail_b10_s21,True,"[""Numeric"", ""Timestamp"", ""Department Name"", ""Financial"", ""Government Agency"", ""Public Service Organization""]","[""department name"", ""financial"", ""government agency"", ""numeric"", ""public service organization"", ""timestamp""]"
+NYC-CG,Mayor's_Management_Report_Agency_Resources.csv,Notes,textual,controlled_character_pattern_tail_b10_s84,True,"[""Department"", ""Financial Value"", ""Government Agency""]","[""department"", ""financial value"", ""government agency""]"
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Agency,textual,controlled_character_pattern_tail_b10_s42,True,"[""Government Agency"", ""Local Government Body"", ""Public Service Department""]","[""government agency"", ""local government body"", ""public service department""]"
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Agency,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Local Government Unit""]","[""government agency"", ""local government unit""]"
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Agency,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency""]","[""government agency""]"
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Service Name,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Service Name,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Service Name,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Goal,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Goal,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Goal,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Goal Description,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Goal Description,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,FY2020_MMR_Agency_Services_and_Goals.csv,Goal Description,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Publication Date,textual,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Publication Date,textual,controlled_character_pattern_tail_b10_s21,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Publication Date,textual,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Agency Number,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Agency Number,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Personnel Count""]","[""personnel count""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Agency Number,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Fiscal Value""]","[""fiscal value""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Report Sort,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Report Sort,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Report Sort,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s42,True,"[""Organization"", ""Government Agency"", ""Public Service Department"", ""Local Government Body""]","[""government agency"", ""local government body"", ""organization"", ""public service department""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s21,True,"[""Government Agency"", ""Department Name"", ""Public Service Organization"", ""Local Government Unit"", ""Fire Department"", ""Comptroller Office"", ""Health and Hospitals Corporation"", ""Borough President"", ""Commission on Racial Equity""]","[""borough president"", ""commission on racial equity"", ""comptroller office"", ""department name"", ""fire department"", ""government agency"", ""health and hospitals corporation"", ""local government unit"", ""public service organization""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Agency Name,textual,controlled_character_pattern_tail_b10_s84,True,"[""Government Agency"", ""Legal Entity"", ""Department"", ""Public Service Organization""]","[""department"", ""government agency"", ""legal entity"", ""public service organization""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Line Number,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Line Number,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Line Number,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Line Number Description,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Line Number Description,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Line Number Description,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Fiscal Year 1,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Fiscal Year 1,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Fiscal Year 1,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Prior Year Actual,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Prior Year Actual,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Prior Year Actual,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Executive Bud,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Executive Bud,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Executive Bud,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Actual,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Actual,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Actual,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Forecast,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Forecast,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 1 Forecast,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 2 Estimate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 2 Estimate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 2 Estimate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 3 Estimate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 3 Estimate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 3 Estimate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 4 Estimate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 4 Estimate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 4 Estimate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 5 Estimate,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 5 Estimate,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Expense_Financial_Plan_-_Exec.csv,Year 5 Estimate,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Published Date,textual,controlled_character_pattern_tail_b10_s42,True,"[""Date"", ""Timestamp""]","[""date"", ""timestamp""]"
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Published Date,textual,controlled_character_pattern_tail_b10_s21,True,"[""Date"", ""Timestamp""]","[""date"", ""timestamp""]"
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Published Date,textual,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Climate Priority,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Climate Priority,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Climate Priority,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Tracking Category,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Tracking Category,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Tracking Category,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Description,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Description,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Description,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Fiscal Year Amount,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Fiscal Year Amount,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv,Fiscal Year Amount,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s42,True,"[""date""]","[""date""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Indicators,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Indicators,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Indicators,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Issuer Type,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Issuer Type,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Issuer Type,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 1,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 1,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 1,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 1 Amount,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 1 Amount,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 1 Amount,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Fiscal Value""]","[""fiscal value""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 2 Amount,numerical,controlled_character_pattern_tail_b10_s42,True,"[""economic_estimate""]","[""economic_estimate""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 2 Amount,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Economic Estimate""]","[""economic estimate""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 2 Amount,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Fiscal Value""]","[""fiscal value""]"
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 3 Amount,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 3 Amount,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 3 Amount,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 4 Amount,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 4 Amount,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 4 Amount,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 5 Amount,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 5 Amount,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Fiscal Year 5 Amount,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Footnotes,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Footnotes,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Debt_Service_Major_Indicators.csv,Footnotes,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s42,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Timestamp""]","[""timestamp""]"
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Publication Date,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Category,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Category,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Category,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s42,True,"[""integer""]","[""integer""]"
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s21,True,"[""Date""]","[""date""]"
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Fiscal Year,numerical,controlled_character_pattern_tail_b10_s84,True,"[""Date""]","[""date""]"
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Subcategory,textual,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Subcategory,textual,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Subcategory,textual,controlled_character_pattern_tail_b10_s84,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Amount,numerical,controlled_character_pattern_tail_b10_s42,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Amount,numerical,controlled_character_pattern_tail_b10_s21,False,null,[]
+NYC-CG,Projection_of_Cash_Source_and_Use.csv,Amount,numerical,controlled_character_pattern_tail_b10_s84,False,null,[]

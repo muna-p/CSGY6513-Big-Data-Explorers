@@ -1,0 +1,15 @@
+dataset,table,column,predicted_label,human_verdict,source,notes
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,Course Level,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,Reviewer noted overlap with Grade but rejected it.
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,Age Group,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,Program Type,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,AgeRange,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,CourseLevel,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,Reviewer noted overlap with Grade but rejected it.
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,ProgramType,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),Course Level,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),Program Type,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),CourseLevel,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),Program Type,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),Grade,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),CourseLevel,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),Course Level,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),CourseLevel,reject,t6-sample-review@bffe883/experiments/q6_manual_review.md,

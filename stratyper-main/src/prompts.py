@@ -6,7 +6,10 @@ from collections import Counter
 def cluster_type_annotation_prompt(dfs:list[pd.DataFrame], cols:list[str], num_samples:int=5, semantic_types:list[str|tuple[str]]=None, 
                                    sampling:str='length', whole_cluster_samples:bool=False, multiple_types:bool=False, context:str=None,
                                    inverted_index:dict[str, set[str]]=None,
-                                   text_ctd_samples:dict[int, list[str]]=None) -> tuple[str, str]:
+                                   text_ctd_samples:dict[int, list[str]]=None,
+                                   cluster_text_samples:list[str]=None,
+                                   cluster_text_positions:list[int]=None,
+                                   table_column_names=None) -> tuple[str, str]:
     system_message = "You are an AI assistant that strictly follows instructions."
     plurality_user_message = "all distinct semantic types that accurately describe" if multiple_types else "the semantic type that accurately describes"
 
@@ -14,7 +17,8 @@ def cluster_type_annotation_prompt(dfs:list[pd.DataFrame], cols:list[str], num_s
     context_message = ""
     if context and context.startswith('most_frequent'):
         k = int(context.rsplit('_', 1)[-1])
-        counts = Counter(col for df, target in zip(dfs, cols) for col in df.columns if col != target)
+        table_columns = table_column_names if table_column_names is not None else [df.columns for df in dfs]
+        counts = Counter(col for columns, target in zip(table_columns, cols) for col in columns if col != target)
         most_common_context = [f"{col} ({count}/{len(dfs)} tables)" for col, count in counts.most_common(k) if count > 1]
         if most_common_context:
             context_message = " You are also given information about columns that co-appear with the ones in the cluster."
@@ -51,15 +55,22 @@ Your task is to identify {plurality_user_message} the data within a group of col
     user_message += f"\n\n{description_message}"
 
     text_ctd_samples = text_ctd_samples or {}
+    cluster_text_positions = set(cluster_text_positions or [])
+    if whole_cluster_samples or cluster_text_samples is not None:
+        names = dict.fromkeys(cols) if cluster_text_samples is not None else set(cols)
+        user_message += f"\n\nColumn names in cluster: {' | '.join(names)}"
+    if cluster_text_samples is not None:
+        user_message += f"\n\nSample Text Values: {json.dumps(cluster_text_samples, ensure_ascii=False)}"
     if whole_cluster_samples:
-        user_message += f"\n\nColumn names in cluster: {' | '.join(list(set(cols)))}"
-        legacy_positions = [i for i in range(len(cols)) if i not in text_ctd_samples]
+        legacy_positions = [i for i in range(len(cols)) if i not in text_ctd_samples and i not in cluster_text_positions]
         if legacy_positions:
             legacy_dfs = [dfs[i] for i in legacy_positions]
             legacy_cols = [cols[i] for i in legacy_positions]
             user_message += f"\n\nSample Values: {sample_values_to_text(legacy_dfs, legacy_cols, sampling, inverted_index, num_samples)}"
 
     for i, df in enumerate(dfs):
+        if i in cluster_text_positions:
+            continue
         if i in text_ctd_samples:
             samples = json.dumps(text_ctd_samples[i], ensure_ascii=False)
         elif not whole_cluster_samples:
@@ -72,7 +83,8 @@ Your task is to identify {plurality_user_message} the data within a group of col
         user_message += context_content_message
 
     if semantic_types:
-        user_message += f"\n\nPossible Semantic Types: {' | '.join(list(set(semantic_types)))}"
+        types = sorted(set(semantic_types)) if cluster_text_samples is not None else set(semantic_types)
+        user_message += f"\n\nPossible Semantic Types: {' | '.join(types)}"
     
     
     if multiple_types:

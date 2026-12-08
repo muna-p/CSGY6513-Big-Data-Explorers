@@ -1,0 +1,11 @@
+dataset,table,column,predicted_label,gold_label,source
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,Grade,Grade Level,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,GRADE,School Grade,Grade Level,t6-sample-review@bffe883/experiments/q6_manual_review.py
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE COURSE (MS CORE and 9-12 ONLY),Academic Course,Course Name,t6-sample-review@bffe883/experiments/q6_manual_review.py
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,SERVICE CATEGORY(K-9* ONLY),Special Education Service Ratio,Student-Teacher Ratio,t6-sample-review@bffe883/experiments/q6_manual_review.py
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,ProgramType,Program Type,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,PROGRAM TYPE,Instructional Program Type,Program Type,t6-sample-review@bffe883/experiments/q6_manual_review.py
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,CORE SUBJECT (MS CORE and 9-12 ONLY),Subject,Academic Subject,t6-sample-review@bffe883/experiments/q6_manual_review.py
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,BOROUGH,Borough,NYC Borough,t6-sample-review@bffe883/experiments/q6_manual_review.py
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,NUMBER OF STUDENTS / SEATS FILLED,Enrollment Count,Student Count,t6-sample-review@bffe883/experiments/q6_manual_review.md
+NYC-E,2010-2011_Class_Size_-_Borough_Summary.csv,AVERAGE CLASS SIZE,Class Size,Average Class Size,t6-sample-review@bffe883/experiments/q6_manual_review.py

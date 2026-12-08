@@ -1,0 +1,514 @@
+datasets:
+- id: NYC-E
+  tables:
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2017_Public_Data_File_Parents.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2017_Public_Data_File_Parents.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2016_Public_Data_File_Student.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2016_Public_Data_File_Student.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/Class_Size_Reduction_Projects.csv
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2013_-_2014_School_Survey_Data.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2013_-_2014_School_Survey_Data.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/School_Based_Programs_by_Borough.csv
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/Cancelled_Projects.csv
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2017_Public_Data_File_Student.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2017_Public_Data_File_Student.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2015_-_2016_Local_Law_60_Meal_Periods.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2015_-_2016_Local_Law_60_Meal_Periods.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2006_-_2011_School_Progress_Reports_-_All_Schools_-__Multiyear_Summary.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/Advanced_Projects.csv
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2010_-_2011_School_Progress_Report.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2010_-_2011_School_Progress_Report.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2019-2020_Local_Law_15_Health_Education_Report_-_Final.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2019-2020_Local_Law_15_Health_Education_Report_-_Final.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2018-2019_Career_and_Technical_Education_Report_Law_174.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2018-2019_Career_and_Technical_Education_Report_Law_174.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/Added_Projects.csv
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2015-16_Local_Law_15_Health_Data_-_Licensed_Health_Instructors.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/Capacity_Projects_in_Process_Site_Locations.csv
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2015_2016_Local_Law_60_Summary.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2015_2016_Local_Law_60_Summary.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2018_Local_Law_163_TASC_Report.csv
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2015_2016_Student_Discipline_Annual_Report_-_R_P_S_TOTALS.json
+  - data: runs/expanded_experiments/datasets/NYC-E/subset-20/data/2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.csv
+    metadata: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata/2020-2021_09212021_LL93_Student_Discipline_2_Annual_Report_-_All.json
+- id: NYC-CG
+  tables:
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Capital_Awards.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Capital_Awards.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Headcount_Actuals_By_Funding_Source.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Headcount_Actuals_By_Funding_Source.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Preliminary_Mayor's_Management_Report_Spending_and_Budget.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Preliminary_Mayor's_Management_Report_Spending_and_Budget.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Total_City,_Transit_and_Housing_Police_Force_Headcount.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Total_City,_Transit_and_Housing_Police_Force_Headcount.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/2019_Subway_Rider_Survey.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/2019_Subway_Rider_Survey.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Hurricane_Sandy_Expense_and_Capital_Estimate_by_Agency.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Preliminary_Mayor's_Management_Report_Agency_Resources.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Preliminary_Mayor's_Management_Report_Agency_Resources.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Debt_Affordability_Statement_Schedules.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Debt_Affordability_Statement_Schedules.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Projected_Citywide_Energy_Cost.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Projected_Citywide_Energy_Cost.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Automations_Dashboard.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Automations_Dashboard.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Verified_Locations_for_NYC_City-Funded_Social_Service_Contracts_FY2018_(Contract).json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Government_Publication_-_Required_Reports.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Government_Publication_-_Required_Reports.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Full-Time_And_Full-Time_Equivalent_Staffing_Levels.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Full-Time_And_Full-Time_Equivalent_Staffing_Levels.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/DOE_Funding_Sources.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/DOE_Funding_Sources.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Mayor's_Management_Report_Agency_Resources.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Mayor's_Management_Report_Agency_Resources.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/FY2020_MMR_Agency_Services_and_Goals.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/FY2020_MMR_Agency_Services_and_Goals.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Expense_Financial_Plan_-_Exec.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Expense_Financial_Plan_-_Exec.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/NYC_Climate_Budgeting_Report%3A_Climate_Funding_Expense_Highlights.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Debt_Service_Major_Indicators.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Debt_Service_Major_Indicators.json
+  - data: runs/expanded_experiments/datasets/NYC-CG/subset-20/data/Projection_of_Cash_Source_and_Use.csv
+    metadata: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata/Projection_of_Cash_Source_and_Use.json
+methods:
+- id: controlled_random_b5_s42
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b5_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b5_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b5_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b5_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_random_b5_s21
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b5_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b5_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b5_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b5_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_random_b5_s84
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b5_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b5_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b5_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b5_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_random_b10_s42
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b10_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b10_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b10_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b10_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_random_b10_s21
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b10_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b10_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b10_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b10_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_random_b10_s84
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b10_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b10_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b10_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b10_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_random_b20_s42
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b20_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b20_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b20_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b20_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_random_b20_s21
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b20_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b20_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b20_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b20_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_random_b20_s84
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/random_b20_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/random_b20_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/random_b20_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/random_b20_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b5_s42
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b5_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b5_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b5_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b5_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b5_s21
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b5_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b5_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b5_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b5_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b5_s84
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b5_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b5_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b5_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b5_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b10_s42
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b10_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b10_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b10_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b10_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b10_s21
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b10_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b10_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b10_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b10_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b10_s84
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b10_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b10_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b10_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b10_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b20_s42
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b20_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b20_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b20_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b20_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b20_s21
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b20_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b20_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b20_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b20_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_length_b20_s84
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/length_b20_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/length_b20_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/length_b20_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/length_b20_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b5_s42
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b5_s21
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b5_s84
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b5_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b5_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b10_s42
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b10_s21
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b10_s84
+  settings:
+    comparison: q2_fixed_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b10_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b10_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b20_s42
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s42
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s42
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s42/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b20_s21
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s21
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s21
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s21/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: controlled_character_pattern_b20_s84
+  settings:
+    comparison: q3_budget
+    comparison_group: expanded_subset-20_controlled
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s84
+      config: runs/expanded_experiments/NYC-E/subset-20/character_pattern_b20_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s84
+      config: runs/expanded_experiments/NYC-CG/subset-20/character_pattern_b20_s84/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+- id: original_stratyper_baseline
+  settings:
+    comparison: baseline
+    comparison_group: expanded_subset-20_legacy
+  runs:
+    NYC-E:
+      directory: runs/expanded_experiments/NYC-E/subset-20/baseline_cascade
+      config: runs/expanded_experiments/NYC-E/subset-20/baseline_cascade/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-E/subset-20/metadata
+    NYC-CG:
+      directory: runs/expanded_experiments/NYC-CG/subset-20/baseline_cascade
+      config: runs/expanded_experiments/NYC-CG/subset-20/baseline_cascade/run_config.yaml
+      data_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/data
+      metadata_directory: runs/expanded_experiments/datasets/NYC-CG/subset-20/metadata
+sampling:
+  seed: 42
+  sample_values: 10
+  context_rows: 3
+  max_context_columns: 9
+  max_value_chars: 160
+judge:
+  endpoint: http://127.0.0.1:11434
+  model: qwen2.5:3b
+  temperature: 0
+  seed: 42
+  num_ctx: 8192
+  num_predict: 512
+  timeout_seconds: 120
+cache_directory: runs/q5/expanded/subset-20/cache

@@ -1,0 +1,73 @@
+dataset,method,phase,setting_id,seed,elapsed_seconds,input_tokens,output_tokens,total_tokens,llm_calls,embedding_cache_status,cost_scope,sample_unit,observed_sample_call_count,observed_sample_group_count,observed_sample_values,observed_sample_min,observed_sample_max,observed_known_representatives,observed_sample_counts_json,observed_sampling_profiles_json
+NYC-E,controlled_character_pattern_b10_s42,prediction_pipeline,c5a9f5bb95daf604,42,41.61877349996939,34177,624,34801,54,reused,,,,,,,,,,
+NYC-E,controlled_character_pattern_b10_s42,ctd,c5a9f5bb95daf604,42,16.165912299999036,15522,300,15822,27,,,cluster,15,15,130,3,10,4,"[10, 10, 5, 10, 10, 9, 10, 10, 7, 3, 10, 10, 6, 10, 10]","[[""cluster"", ""character_pattern"", 42, 10]]"
+NYC-E,controlled_character_pattern_b10_s42,ccta,c5a9f5bb95daf604,42,14.274257700017188,18655,324,18979,27,,,,,,,,,,,
+NYC-E,controlled_character_pattern_b10_s42,historical_judge,c5a9f5bb95daf604,42,,,,,,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s42,prediction_pipeline,c5a9f5bb95daf604,42,41.44051779998699,27936,418,28354,42,reused,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s42,ctd,c5a9f5bb95daf604,42,12.448160600033589,10173,174,10347,18,,,cluster,8,8,80,10,10,3,"[10, 10, 10, 10, 10, 10, 10, 10]","[[""cluster"", ""character_pattern"", 42, 10]]"
+NYC-CG,controlled_character_pattern_b10_s42,ccta,c5a9f5bb95daf604,42,16.69795309996698,17763,244,18007,24,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s42,historical_judge,c5a9f5bb95daf604,42,,,,,,,,,,,,,,,,
+NYC-E,controlled_character_pattern_b10_s21,prediction_pipeline,c5a9f5bb95daf604,21,43.268241000012495,36232,653,36885,57,reused,,,,,,,,,,
+NYC-E,controlled_character_pattern_b10_s21,ctd,c5a9f5bb95daf604,21,15.794711299997289,15437,262,15699,27,,,cluster,15,15,130,3,10,5,"[10, 10, 5, 10, 10, 9, 10, 10, 7, 3, 10, 10, 6, 10, 10]","[[""cluster"", ""character_pattern"", 21, 10]]"
+NYC-E,controlled_character_pattern_b10_s21,ccta,c5a9f5bb95daf604,21,16.258920299995225,20795,391,21186,30,,,,,,,,,,,
+NYC-E,controlled_character_pattern_b10_s21,historical_judge,c5a9f5bb95daf604,21,,,,,,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s21,prediction_pipeline,c5a9f5bb95daf604,21,44.14881380001316,28035,452,28487,42,reused,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s21,ctd,c5a9f5bb95daf604,21,14.24970340001164,10222,195,10417,18,,,cluster,8,8,80,10,10,3,"[10, 10, 10, 10, 10, 10, 10, 10]","[[""cluster"", ""character_pattern"", 21, 10]]"
+NYC-CG,controlled_character_pattern_b10_s21,ccta,c5a9f5bb95daf604,21,16.870206099993084,17813,257,18070,24,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s21,historical_judge,c5a9f5bb95daf604,21,,,,,,,,,,,,,,,,
+NYC-E,controlled_character_pattern_b10_s84,prediction_pipeline,c5a9f5bb95daf604,84,46.01812110003084,37313,712,38025,57,reused,,,,,,,,,,
+NYC-E,controlled_character_pattern_b10_s84,ctd,c5a9f5bb95daf604,84,16.50136430002749,15954,327,16281,27,,,cluster,15,15,130,3,10,4,"[10, 10, 5, 10, 10, 9, 10, 10, 7, 3, 10, 10, 6, 10, 10]","[[""cluster"", ""character_pattern"", 84, 10]]"
+NYC-E,controlled_character_pattern_b10_s84,ccta,c5a9f5bb95daf604,84,18.406327200005762,21359,385,21744,30,,,,,,,,,,,
+NYC-E,controlled_character_pattern_b10_s84,historical_judge,c5a9f5bb95daf604,84,,,,,,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s84,prediction_pipeline,c5a9f5bb95daf604,84,42.89677280001342,26833,397,27230,41,reused,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s84,ctd,c5a9f5bb95daf604,84,14.05768980004359,10125,160,10285,18,,,cluster,8,8,80,10,10,3,"[10, 10, 10, 10, 10, 10, 10, 10]","[[""cluster"", ""character_pattern"", 84, 10]]"
+NYC-CG,controlled_character_pattern_b10_s84,ccta,c5a9f5bb95daf604,84,15.955919500032905,16708,237,16945,23,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_b10_s84,historical_judge,c5a9f5bb95daf604,84,,,,,,,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s42,prediction_pipeline,981dd45e727cd475,42,56.66435169999022,37119,668,37787,58,reused,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s42,ctd,981dd45e727cd475,42,22.41663440002594,15439,290,15729,27,,,cluster,15,15,130,3,10,4,"[10, 10, 5, 10, 10, 9, 10, 10, 7, 3, 10, 10, 6, 10, 10]","[[""cluster"", ""character_pattern_tail"", 42, 10]]"
+NYC-E,controlled_character_pattern_tail_b10_s42,ccta,981dd45e727cd475,42,21.705625700065866,21680,378,22058,31,,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s42,historical_judge,981dd45e727cd475,42,,,,,,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s42,prediction_pipeline,981dd45e727cd475,42,35.979274999932386,26975,418,27393,41,reused,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s42,ctd,981dd45e727cd475,42,11.377905599889345,10189,176,10365,18,,,cluster,8,8,80,10,10,3,"[10, 10, 10, 10, 10, 10, 10, 10]","[[""cluster"", ""character_pattern_tail"", 42, 10]]"
+NYC-CG,controlled_character_pattern_tail_b10_s42,ccta,981dd45e727cd475,42,13.245142300031148,16786,242,17028,23,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s42,historical_judge,981dd45e727cd475,42,,,,,,,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s21,prediction_pipeline,981dd45e727cd475,21,52.598761199973524,35658,640,36298,56,reused,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s21,ctd,981dd45e727cd475,21,20.81239919993095,15459,275,15734,27,,,cluster,15,15,130,3,10,5,"[10, 10, 5, 10, 10, 9, 10, 10, 7, 3, 10, 10, 6, 10, 10]","[[""cluster"", ""character_pattern_tail"", 21, 10]]"
+NYC-E,controlled_character_pattern_tail_b10_s21,ccta,981dd45e727cd475,21,18.640888800029643,20199,365,20564,29,,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s21,historical_judge,981dd45e727cd475,21,,,,,,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s21,prediction_pipeline,981dd45e727cd475,21,35.30132890003733,27142,456,27598,41,reused,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s21,ctd,981dd45e727cd475,21,11.525935499928892,10353,216,10569,18,,,cluster,8,8,80,10,10,3,"[10, 10, 10, 10, 10, 10, 10, 10]","[[""cluster"", ""character_pattern_tail"", 21, 10]]"
+NYC-CG,controlled_character_pattern_tail_b10_s21,ccta,981dd45e727cd475,21,12.557088800007477,16789,240,17029,23,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s21,historical_judge,981dd45e727cd475,21,,,,,,,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s84,prediction_pipeline,981dd45e727cd475,84,52.37407360004727,35339,586,35925,56,reused,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s84,ctd,981dd45e727cd475,84,20.181545500061475,15422,241,15663,27,,,cluster,15,15,130,3,10,5,"[10, 10, 5, 10, 10, 9, 10, 10, 7, 3, 10, 10, 6, 10, 10]","[[""cluster"", ""character_pattern_tail"", 84, 10]]"
+NYC-E,controlled_character_pattern_tail_b10_s84,ccta,981dd45e727cd475,84,19.69396589999087,19917,345,20262,29,,,,,,,,,,,
+NYC-E,controlled_character_pattern_tail_b10_s84,historical_judge,981dd45e727cd475,84,,,,,,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s84,prediction_pipeline,981dd45e727cd475,84,34.67339390004054,26877,401,27278,41,reused,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s84,ctd,981dd45e727cd475,84,11.10635859996546,10160,163,10323,18,,,cluster,8,8,80,10,10,3,"[10, 10, 10, 10, 10, 10, 10, 10]","[[""cluster"", ""character_pattern_tail"", 84, 10]]"
+NYC-CG,controlled_character_pattern_tail_b10_s84,ccta,981dd45e727cd475,84,12.541291299974546,16717,238,16955,23,,,,,,,,,,,
+NYC-CG,controlled_character_pattern_tail_b10_s84,historical_judge,981dd45e727cd475,84,,,,,,,,,,,,,,,,
+ALL,controlled_character_pattern_b10_s42,prediction_pipeline,c5a9f5bb95daf604,42,83.05929129995639,62113,1042,63155,96,reused,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_b10_s42,ctd,c5a9f5bb95daf604,42,28.614072900032625,25695,474,26169,45,,sum_of_dataset_runs,,,,210,,,7,,
+ALL,controlled_character_pattern_b10_s42,ccta,c5a9f5bb95daf604,42,30.97221079998417,36418,568,36986,51,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_b10_s42,historical_judge,c5a9f5bb95daf604,42,,,,,,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_b10_s21,prediction_pipeline,c5a9f5bb95daf604,21,87.41705480002565,64267,1105,65372,99,reused,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_b10_s21,ctd,c5a9f5bb95daf604,21,30.04441470000893,25659,457,26116,45,,sum_of_dataset_runs,,,,210,,,8,,
+ALL,controlled_character_pattern_b10_s21,ccta,c5a9f5bb95daf604,21,33.12912639998831,38608,648,39256,54,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_b10_s21,historical_judge,c5a9f5bb95daf604,21,,,,,,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_b10_s84,prediction_pipeline,c5a9f5bb95daf604,84,88.91489390004426,64146,1109,65255,98,reused,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_b10_s84,ctd,c5a9f5bb95daf604,84,30.55905410007108,26079,487,26566,45,,sum_of_dataset_runs,,,,210,,,7,,
+ALL,controlled_character_pattern_b10_s84,ccta,c5a9f5bb95daf604,84,34.36224670003867,38067,622,38689,53,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_b10_s84,historical_judge,c5a9f5bb95daf604,84,,,,,,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s42,prediction_pipeline,981dd45e727cd475,42,92.6436266999226,64094,1086,65180,99,reused,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s42,ctd,981dd45e727cd475,42,33.79453999991529,25628,466,26094,45,,sum_of_dataset_runs,,,,210,,,7,,
+ALL,controlled_character_pattern_tail_b10_s42,ccta,981dd45e727cd475,42,34.950768000097014,38466,620,39086,54,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s42,historical_judge,981dd45e727cd475,42,,,,,,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s21,prediction_pipeline,981dd45e727cd475,21,87.90009010001086,62800,1096,63896,97,reused,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s21,ctd,981dd45e727cd475,21,32.33833469985984,25812,491,26303,45,,sum_of_dataset_runs,,,,210,,,8,,
+ALL,controlled_character_pattern_tail_b10_s21,ccta,981dd45e727cd475,21,31.19797760003712,36988,605,37593,52,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s21,historical_judge,981dd45e727cd475,21,,,,,,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s84,prediction_pipeline,981dd45e727cd475,84,87.0474675000878,62216,987,63203,97,reused,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s84,ctd,981dd45e727cd475,84,31.287904100026935,25582,404,25986,45,,sum_of_dataset_runs,,,,210,,,8,,
+ALL,controlled_character_pattern_tail_b10_s84,ccta,981dd45e727cd475,84,32.23525719996542,36634,583,37217,52,,sum_of_dataset_runs,,,,,,,,,
+ALL,controlled_character_pattern_tail_b10_s84,historical_judge,981dd45e727cd475,84,,,,,,,sum_of_dataset_runs,,,,,,,,,
