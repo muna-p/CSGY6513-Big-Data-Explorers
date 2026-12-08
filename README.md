@@ -51,8 +51,7 @@ Separate candidate pools can yield different judgments for the same label. The m
 ### Team and upstream work
 
 - **Rui (Rye) Geng** coordinated the project, implemented per-column character-pattern sampling and shared evaluation, integrated the pipeline, ran the 40-table study and tail ablation, and assembled the report and reproducibility materials.
-- **Nomunaa Purevbayar** implemented the three-sampler comparison and fixed per-cluster budget protocol, ran early fixed-budget and budget-sensitivity experiments, and documented their results. See [sampling branch](https://github.com/muna-p/CSGY6513-Big-Data-Explorers/tree/rq1-sampling) and [budget branch](https://github.com/muna-p/CSGY6513-Big-Data-Explorers/tree/rq2-patterns-sample-budgets).
+- **Nomunaa Purevbayar** implemented the three-sampler comparison and fixed per-cluster budget protocol, ran early fixed-budget and budget-sensitivity experiments, and documented their results.
 - **Abrar Zaki** implemented numerical feature variants, ran the historical numerical study, and performed manual evaluation and failure analysis. See [numerical branch](https://github.com/muna-p/CSGY6513-Big-Data-Explorers/tree/t4-numerical-cols) and [manual review branch](https://github.com/muna-p/CSGY6513-Big-Data-Explorers/tree/t6-sample-review).
 
 This project extends **StraTyper: Automated Semantic Type Discovery and Multi-Type Annotation for Dataset Collections** by Christos Koutras and Juliana Freire. The [original paper](https://arxiv.org/abs/2602.04004) and [VIDA-NYU repository](https://github.com/VIDA-NYU/stratyper) describe the upstream implementation. See the [upstream README](stratyper-main/README.md) for its authors' instructions. No additional license is asserted for upstream code or dataset archives.
-
